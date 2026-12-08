@@ -1,12 +1,33 @@
-# CHPC status, 2026-12-08T19:35Z (Tue Dec 08 12:35 MST)
+# CHPC status, 2026-12-08T19:48Z (Tue Dec 08 12:48 MST)
 
 ## Queue
 ```
 CLUSTER: granite
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
+   2747245           fp_AlN  PD        0:00  1-00:00:00 (Resources)
+   2747244           fp_GaN  PD        0:00  1-00:00:00 (Resources)
+   2747258  s15_1e-7_b12_m1  PD        0:00  3-00:00:00 (Resources)
+   2747257  s15_1e-7_b12_m0  PD        0:00  3-00:00:00 (Resources)
+   2747256  s15_1e-8_b12_m1  PD        0:00  3-00:00:00 (Resources)
+   2747255  s15_1e-8_b12_m0  PD        0:00  3-00:00:00 (Resources)
+   2747254  s15_1e-9_b12_m1  PD        0:00  3-00:00:00 (Resources)
+   2747253  s15_1e-9_b12_m0  PD        0:00  3-00:00:00 (Resources)
+   2747252 g15_1e-7_b12_44_  PD        0:00  2-00:00:00 (Resources)
+   2747251 g15_1e-8_b12_44_  PD        0:00  2-00:00:00 (Resources)
+   2747250 g15_1e-9_b12_44_  PD        0:00  2-00:00:00 (Resources)
+   2747249 g15_1e-9_b12_48_  PD        0:00  2-00:00:00 (Resources)
+   2747248 g15_1e-9_b12_24_  PD        0:00  2-00:00:00 (Resources)
+   2747247 g15_1e-9_b48_44_  PD        0:00  2-00:00:00 (Resources)
+   2747246 g15_1e-9_b24_44_  PD        0:00  2-00:00:00 (Resources)
+   2747238            fp_Si   R        0:04  1-00:00:00 grn034
+   2747239            fp_Ge   R        0:04  1-00:00:00 grn055
+   2747240          fp_GaAs   R        0:04  1-00:00:00 grn057
+   2747241           fp_InP   R        0:04  1-00:00:00 grn056
+   2747242           fp_SiC   R        0:04  1-00:00:00 grn060
+   2747243             fp_C   R        0:04  1-00:00:00 grn059
 CLUSTER: notchpeak
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
-  17859377      chpc-status   R        0:07       10:00 notch081
+  17861049      chpc-status  PD        0:00       10:00 (BeginTime)
 CLUSTER: kingspeak
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
 ```
@@ -142,6 +163,18 @@ dT_eq 52.993 dT_lat 52.864
 ## GiftBTE runs active in the last 2 hours (iterations, last residual)
 ```
 ```
+
+## First-principles materials
+| material | relax | scf | phonons | dispersion | 3rd-order supercells | ShengBTE kappa (W/mK) |
+|---|---|---|---|---|---|---|
+| AlN |  |  |  |  |  |  |
+| C |  |  |  |  |  |  |
+| GaAs |  |  |  |  |  |  |
+| GaN |  |  |  |  |  |  |
+| Ge |  |  |  |  |  |  |
+| InP |  |  |  |  |  |  |
+| Si |  |  |  |  |  |  |
+| SiC |  |  |  |  |  |  |
 
 ## Inbox (last 15 entries)
 ```
