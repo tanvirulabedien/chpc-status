@@ -1,4 +1,4 @@
-# CHPC status, 2026-12-08T07:31Z (Tue Dec 08 00:31 MST)
+# CHPC status, 2026-12-08T08:31Z (Tue Dec 08 01:31 MST)
 
 ## Queue
 ```
@@ -6,7 +6,7 @@ CLUSTER: granite
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
 CLUSTER: notchpeak
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
-  17846642      chpc-status   R        0:05       10:00 notch081
+  17848749      chpc-status   R        0:05       10:00 notch081
 CLUSTER: kingspeak
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
 ```
@@ -141,7 +141,6 @@ dT_eq 52.993 dT_lat 52.864
 
 ## GiftBTE runs active in the last 2 hours (iterations, last residual)
 ```
-finfet_eq15/1e-7_1e-8/run.log 912 Temperature:9.99765e-09
 ```
 
 ## Inbox (last 15 entries)
