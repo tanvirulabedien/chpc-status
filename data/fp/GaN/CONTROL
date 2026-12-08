@@ -1,0 +1,22 @@
+&allocations
+ nelements=2, natoms=4, ngrid(:)=24 24 16, norientations=0
+&end
+&crystal
+ lfactor=1.0,
+ lattvec(:,1)=0.32162327 -0.00000000 -0.00000000,
+ lattvec(:,2)=-0.16081164 0.27853392 -0.00000000,
+ lattvec(:,3)=-0.00000000 -0.00000000 0.52392142,
+ elements="Ga" "N",
+ types=1 1 2 2,
+ positions(:,1)=0.3333333333 0.6666666667 0.0001688769,
+ positions(:,2)=0.6666666667 0.3333333333 0.5001688769,
+ positions(:,3)=0.3333333333 0.6666666667 0.3768311231,
+ positions(:,4)=0.6666666667 0.3333333333 0.8768311231,
+ scell(:)=6 6 4
+&end
+&parameters
+ T=300.0, scalebroad=1.0
+&end
+&flags
+ isotopes=.true., nonanalytic=.true., espresso=.true.
+&end
