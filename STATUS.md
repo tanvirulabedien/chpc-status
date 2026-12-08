@@ -1,18 +1,12 @@
-# CHPC status, 2026-12-08T05:30Z (Mon Dec 07 22:30 MST)
+# CHPC status, 2026-12-08T06:31Z (Mon Dec 07 23:31 MST)
 
 ## Queue
 ```
 CLUSTER: granite
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
-   2739940        ex64_1e-7  PD        0:00  1-00:00:00 (Resources)
-   2739941       ex128_1e-7  PD        0:00  1-00:00:00 (Resources)
-   2739934 log145_1e-7_1e-8   R       41:00  1-00:00:00 grn052
-   2740547   eq15_1e-7_1e-8   R       18:08  1-00:00:00 grn056
-   2739939       ex128_1e-8   R        0:59  1-00:00:00 grn056
-   2739938        ex64_1e-8   R        3:10  1-00:00:00 grn058
 CLUSTER: notchpeak
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
-  17838154      chpc-status   R        0:05       10:00 notch081
+  17843255      chpc-status   R        0:07       10:00 notch082
 CLUSTER: kingspeak
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
 ```
@@ -26,8 +20,10 @@ CLUSTER: kingspeak
   GMRES it 450 res 1.02e-08 t 25874s
 ```
 
-### finfet_eq15/eq15_1e-7_1e-8_2740547.out  (12-08T05:13Z)
+### finfet_eq15/eq15_1e-7_1e-8_2740547.out  (12-08T05:39Z)
 ```
+wall=1572 iters=912 finished=1
+dT_eq 5.834 dT_lat 5.867
 ```
 
 ### finfet_eq15/eq15_1e-7_ship_2740546.out  (12-08T05:12Z)
@@ -60,8 +56,16 @@ wall=197 iters=104 finished=1
 dT_eq 72.555 dT_lat 87.950
 ```
 
-### finfet_example/ex128_1e-8_2739939.out  (12-08T05:30Z)
+### finfet_example/ex128_1e-7_2739941.out  (12-08T05:32Z)
 ```
+wall=40 iters=6 finished=1
+dT_eq 3.703 dT_lat 3.789
+```
+
+### finfet_example/ex128_1e-8_2739939.out  (12-08T05:35Z)
+```
+wall=301 iters=86 finished=1
+dT_eq 10.461 dT_lat 10.914
 ```
 
 ### finfet_example/ex128_1e-9_2739937.out  (12-08T05:29Z)
@@ -70,8 +74,16 @@ wall=281 iters=80 finished=1
 dT_eq 56.495 dT_lat 58.708
 ```
 
-### finfet_example/ex64_1e-8_2739938.out  (12-08T05:27Z)
+### finfet_example/ex64_1e-7_2739940.out  (12-08T05:31Z)
 ```
+wall=28 iters=6 finished=1
+dT_eq 3.701 dT_lat 3.788
+```
+
+### finfet_example/ex64_1e-8_2739938.out  (12-08T05:31Z)
+```
+wall=187 iters=87 finished=1
+dT_eq 10.458 dT_lat 10.919
 ```
 
 ### finfet_example/ex64_1e-9_2739936.out  (12-08T05:24Z)
@@ -80,8 +92,10 @@ wall=181 iters=79 finished=1
 dT_eq 55.961 dT_lat 58.138
 ```
 
-### finfet_log145/log145_1e-7_1e-8_2739934.out  (12-08T04:50Z)
+### finfet_log145/log145_1e-7_1e-8_2739934.out  (12-08T05:31Z)
 ```
+wall=2482 iters=972 finished=1
+dT_eq 6.307 dT_lat 6.339
 ```
 
 ### finfet_log145/log145_1e-7_ship_2739935.out  (12-08T05:03Z)
@@ -134,13 +148,13 @@ dT_eq 52.993 dT_lat 52.864
 
 ## GiftBTE runs active in the last 2 hours (iterations, last residual)
 ```
-finfet_eq15/1e-7_1e-8/run.log 589 Temperature:9.67848e-08
+finfet_eq15/1e-7_1e-8/run.log 912 Temperature:9.99765e-09
 finfet_eq15/1e-7_ship/run.log 13 Temperature:9.9823e-06
 finfet_eq15/1e-8_1e-8/run.log 564 Temperature:9.91898e-09
 finfet_eq15/1e-8_ship/run.log 118 Temperature:9.89846e-06
 finfet_eq15/1e-9_1e-8/run.log 257 Temperature:9.66014e-09
 finfet_eq15/1e-9_ship/run.log 104 Temperature:9.83906e-06
-finfet_log145/1e-7_1e-8/run.log 958 Temperature:1.09605e-08
+finfet_log145/1e-7_1e-8/run.log 972 Temperature:9.98496e-09
 finfet_log145/1e-7_ship/run.log 17 Temperature:9.63555e-06
 finfet_log145/1e-8_1e-8/run.log 645 Temperature:9.91299e-09
 finfet_log145/1e-8_ship/run.log 130 Temperature:9.92982e-06
