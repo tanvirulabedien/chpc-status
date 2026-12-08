@@ -1,4 +1,4 @@
-# CHPC status, 2026-12-08T00:29Z (Mon Dec 07 17:29 MST)
+# CHPC status, 2026-12-08T01:30Z (Mon Dec 07 18:30 MST)
 
 ## Queue
 ```
@@ -6,7 +6,7 @@ CLUSTER: granite
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
 CLUSTER: notchpeak
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
-  17819324      chpc-status   R        0:06       10:00 notch081
+  17822497      chpc-status   R        0:05       10:00 notch081
 CLUSTER: kingspeak
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
 ```
@@ -17,12 +17,6 @@ CLUSTER: kingspeak
 ```
 wall=4370 iters=648 finished=1
 dT_eq 14.661 dT_lat 15.340
-```
-
-### finfet_conv/d128_1e-9_2704593.out  (12-05T00:41Z)
-```
-wall=2035 iters=297 finished=1
-dT_eq 75.875 dT_lat 90.188
 ```
 
 ### finfet_conv/swift_sw_r1_1e-7_2704592.out  (12-05T07:13Z)
