@@ -1,0 +1,4 @@
+# CHPC job inbox. One request per line: ID TEMPLATE [KEY=VALUE ...]
+# Templates live on CHPC in .chpc_status/templates; keys: SCALE TOL NT NP; values: numbers or "ship".
+# The hourly status job submits each new ID once and logs it under "Inbox" in STATUS.md.
+test_reject_1 no_such_template.slurm SCALE=1e-9
