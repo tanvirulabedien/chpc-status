@@ -1,0 +1,54 @@
+{
+ "kpts": [
+  8,
+  8,
+  8
+ ],
+ "nq": [
+  6,
+  6,
+  6
+ ],
+ "sc": [
+  4,
+  4,
+  4
+ ],
+ "cutoff": -3,
+ "ngrid": [
+  24,
+  24,
+  24
+ ],
+ "T": 300,
+ "nchunk": 8,
+ "species": [
+  [
+   "Ge",
+   72.63,
+   "Ge"
+  ]
+ ],
+ "ibrav": 2,
+ "celldm": {
+  "1": 10.88
+ },
+ "atoms": [
+  [
+   "Ge",
+   0,
+   0,
+   0
+  ],
+  [
+   "Ge",
+   0.25,
+   0.25,
+   0.25
+  ]
+ ],
+ "ecut": 70,
+ "polar": false,
+ "system_extra": "occupations='smearing', smearing='mv', degauss=0.01",
+ "name": "Ge"
+}
