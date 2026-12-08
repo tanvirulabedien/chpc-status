@@ -1,4 +1,4 @@
-# CHPC status, 2026-12-08T06:31Z (Mon Dec 07 23:31 MST)
+# CHPC status, 2026-12-08T07:31Z (Tue Dec 08 00:31 MST)
 
 ## Queue
 ```
@@ -6,19 +6,12 @@ CLUSTER: granite
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
 CLUSTER: notchpeak
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
-  17843255      chpc-status   R        0:07       10:00 notch082
+  17846642      chpc-status   R        0:05       10:00 notch081
 CLUSTER: kingspeak
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
 ```
 
 ## Job outputs changed in the last 3 days
-
-### finfet_conv/swift_sw_r1_1e-7_2704592.out  (12-05T07:13Z)
-```
-[swiftbte-unstructured] cells=924288 bands=12 (DOM 7, P1 5) dirs=128 spec.faces=27584 diff.faces=35680 unknowns=25889312 GMRES it=470 res=2.3e-09 balance=-8.4e-10 | setup 77.2s solve 26963.7s total 27095.6s
-{"scale": 1e-07, "cells": 924288, "bands": 12, "dirs": 128, "precond": true, "dT_eq": 5.95896007091284, "dT_lattice": 5.989219688172044, "dT_fourier": 3.147485660381895, "iters": 470, "residual": 2.3324372831936126e-09, "balance": -8.419406495881266e-10, "timings": {"setup": 77.19527888298035, "order": 12.416796207427979, "gmres": 26963.735545635223, "total": 27095.622545719147}, "wall_s": 27095.8
-  GMRES it 450 res 1.02e-08 t 25874s
-```
 
 ### finfet_eq15/eq15_1e-7_1e-8_2740547.out  (12-08T05:39Z)
 ```
@@ -149,17 +142,6 @@ dT_eq 52.993 dT_lat 52.864
 ## GiftBTE runs active in the last 2 hours (iterations, last residual)
 ```
 finfet_eq15/1e-7_1e-8/run.log 912 Temperature:9.99765e-09
-finfet_eq15/1e-7_ship/run.log 13 Temperature:9.9823e-06
-finfet_eq15/1e-8_1e-8/run.log 564 Temperature:9.91898e-09
-finfet_eq15/1e-8_ship/run.log 118 Temperature:9.89846e-06
-finfet_eq15/1e-9_1e-8/run.log 257 Temperature:9.66014e-09
-finfet_eq15/1e-9_ship/run.log 104 Temperature:9.83906e-06
-finfet_log145/1e-7_1e-8/run.log 972 Temperature:9.98496e-09
-finfet_log145/1e-7_ship/run.log 17 Temperature:9.63555e-06
-finfet_log145/1e-8_1e-8/run.log 645 Temperature:9.91299e-09
-finfet_log145/1e-8_ship/run.log 130 Temperature:9.92982e-06
-finfet_log145/1e-9_1e-8/run.log 295 Temperature:9.85934e-09
-finfet_log145/1e-9_ship/run.log 118 Temperature:9.8399e-06
 ```
 
 ## Inbox (last 15 entries)
