@@ -1,15 +1,12 @@
-# CHPC status, 2026-12-07T23:29Z (Mon Dec 07 16:29 MST)
+# CHPC status, 2026-12-08T00:29Z (Mon Dec 07 17:29 MST)
 
 ## Queue
 ```
 CLUSTER: granite
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
-   2735168     lin12db_1e-9  PD        0:00  3-00:00:00 (Resources)
-   2735169     lin12db_1e-8  PD        0:00  3-00:00:00 (Resources)
-   2735170     lin12db_1e-7  PD        0:00  3-00:00:00 (Resources)
 CLUSTER: notchpeak
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
-  17818096      chpc-status   R        0:05       10:00 notch081
+  17819324      chpc-status   R        0:06       10:00 notch081
 CLUSTER: kingspeak
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
 ```
@@ -35,6 +32,27 @@ dT_eq 75.875 dT_lat 90.188
   GMRES it 450 res 1.02e-08 t 25874s
 ```
 
+### finfet_paperbands/lin12db_1e-7_2735170.out  (12-08T00:06Z)
+```
+wall=1296 iters=901 finished=1
+dT_eq 4.341 dT_lat 4.343
+```
+
+### finfet_paperbands/lin12db_1e-8_2735169.out  (12-07T23:49Z)
+```
+wall=402 iters=259 finished=1
+dT_eq 8.216 dT_lat 8.229
+```
+
+### finfet_paperbands/lin12db_1e-9_2735168.out  (12-07T23:42Z)
+```
+wall=278 iters=165 finished=1
+dT_eq 52.993 dT_lat 52.864
+```
+
 ## GiftBTE runs active in the last 2 hours (iterations, last residual)
 ```
+finfet_paperbands/lin12db_1e-7/run.log 901 Temperature:9.98845e-09
+finfet_paperbands/lin12db_1e-8/run.log 259 Temperature:9.81013e-09
+finfet_paperbands/lin12db_1e-9/run.log 165 Temperature:9.38961e-09
 ```
