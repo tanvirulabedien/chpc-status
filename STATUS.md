@@ -1,4 +1,4 @@
-# CHPC status, 2026-12-08T08:31Z (Tue Dec 08 01:31 MST)
+# CHPC status, 2026-12-08T09:32Z (Tue Dec 08 02:32 MST)
 
 ## Queue
 ```
@@ -6,7 +6,7 @@ CLUSTER: granite
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
 CLUSTER: notchpeak
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
-  17848749      chpc-status   R        0:05       10:00 notch081
+  17849786      chpc-status   R        0:05       10:00 notch081
 CLUSTER: kingspeak
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
 ```
