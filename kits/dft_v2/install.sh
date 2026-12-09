@@ -21,6 +21,7 @@ for m in GaAs InP SiC GaN AlN; do
     fi
     echo "$m quick: $(sbatch --parsable $SUB --requeue -n 16 -N 1 -t 8:00:00 -J fpq_$m --export=ALL,STAGE=final fp_driver.slurm)" )
 done
+[ "${QUICK_ONLY:-0}" = 1 ] && { echo "quick check submitted (QUICK_ONLY=1); v2 rerun not installed"; exit 0; }
 # ---------- 2) pseudopotentials (PseudoDojo NC SR LDA v0.4.1 standard, from the JuliaMolSim/PseudoLibrary mirror)
 if [ ! -d $D/pseudo_dojo_lda ]; then
   rm -rf $D/_pl && git clone -q --depth 1 --filter=blob:none --sparse https://github.com/JuliaMolSim/PseudoLibrary $D/_pl
