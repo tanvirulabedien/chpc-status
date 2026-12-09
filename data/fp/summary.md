@@ -1,10 +1,18 @@
 | material | relax | scf | phonons | dispersion | 3rd-order supercells | ShengBTE kappa (W/mK) |
 |---|---|---|---|---|---|---|
-| AlN | done | done | done | done | 92/92 | -0.1617776844+158 |
+| AlN | done | done | done | done | 92/92 | 0.2691730239E+03 |
+| AlNv2 |  |  |  |  |  |  |
 | C | done | done | done | done | 76/76 | 0.2417034176E+04 |
-| GaAs | done | done | done | done | 144/144 | 0.4022421568E+02 |
-| GaN | done | done | done | done | 92/92 | 0.5819501217E+02 |
+| Cv2 | done | done |  |  |  |  |
+| GaAs | done | done | done | done | 144/144 | 0.4012062874E+02 |
+| GaAsv2 | done | done |  |  |  |  |
+| GaN | done | done | done | done | 92/92 | 0.2230265626E+03 |
+| GaNv2 |  |  |  |  |  |  |
 | Ge | done | done | done | done | 76/76 | 0.5217915087E+02 |
-| InP | done | done | done | done | 144/144 | 0.4037042904E+02 |
+| Gev2 | done | done |  |  |  |  |
+| InP | done | done | done | done | 144/144 | 0.3919572656E+02 |
+| InPv2 |  |  |  |  |  |  |
 | Si | done | done | done | done | 76/76 | 0.1112709799E+03 |
-| SiC | done | done | done | done | 144/144 | 0.6204846503E+02 |
+| SiC | done | done | done | done | 144/144 | 0.9523331859E+02 |
+| SiCv2 |  |  |  |  |  |  |
+| Siv2 | done | done |  |  |  |  |

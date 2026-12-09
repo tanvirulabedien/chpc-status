@@ -1,0 +1,74 @@
+Dielectric constant in cartesian axis 
+
+          (      13.350920011       0.000000000       0.000000000 )
+          (       0.000000000      13.350920011      -0.000000000 )
+          (       0.000000000      -0.000000000      13.350920011 )
+
+          Effective charges (d Force / dE) in cartesian axis without acoustic sum rule applied (asr)
+
+           atom    1  Si    Mean Z*:       -0.00864
+      Ex  (       -0.00864        0.00000        0.00000 )
+      Ey  (        0.00000       -0.00864       -0.00000 )
+      Ez  (        0.00000       -0.00000       -0.00864 )
+           atom    2  Si    Mean Z*:       -0.00864
+      Ex  (       -0.00864        0.00000        0.00000 )
+      Ey  (        0.00000       -0.00864       -0.00000 )
+      Ez  (        0.00000       -0.00000       -0.00864 )
+
+          Effective charges Sum: Mean:       -0.01728
+             -0.01728        0.00000        0.00000
+              0.00000       -0.01728       -0.00000
+              0.00000       -0.00000       -0.01728
+
+          Effective charges (d Force / dE) in cartesian axis with asr applied: 
+           atom    1  Si    Mean Z*:       -0.00000
+      E*x (        0.00000       -0.00000       -0.00000 )
+      E*y (        0.00000        0.00000        0.00000 )
+      E*z (        0.00000        0.00000       -0.00000 )
+           atom    2  Si    Mean Z*:        0.00000
+      E*x (        0.00000        0.00000        0.00000 )
+      E*y (        0.00000        0.00000       -0.00000 )
+      E*z (        0.00000       -0.00000        0.00000 )
+
+
+     Representation #   1 modes #   1   2   3
+
+     Self-consistent Calculation
+
+      iter #   1 total cpu time :    10.5 secs   av.it.:   5.8
+      thresh= 1.000E-02 alpha_mix =  0.700 |ddv_scf|^2 =  2.275E-08
+
+      iter #   2 total cpu time :    11.4 secs   av.it.:  11.3
+      thresh= 1.508E-05 alpha_mix =  0.700 |ddv_scf|^2 =  5.117E-10
+
+      iter #   3 total cpu time :    12.5 secs   av.it.:  11.3
+      thresh= 2.262E-06 alpha_mix =  0.700 |ddv_scf|^2 =  1.909E-11
+
+      iter #   4 total cpu time :    13.5 secs   av.it.:  11.1
+      thresh= 4.369E-07 alpha_mix =  0.700 |ddv_scf|^2 =  6.193E-14
+
+      iter #   5 total cpu time :    14.6 secs   av.it.:  11.4
+      thresh= 2.489E-08 alpha_mix =  0.700 |ddv_scf|^2 =  2.845E-16
+
+      iter #   6 total cpu time :    15.7 secs   av.it.:  11.3
+      thresh= 1.687E-09 alpha_mix =  0.700 |ddv_scf|^2 =  1.553E-18
+
+     End of self-consistent calculation
+
+     Convergence has been achieved 
+
+
+     Representation #   2 modes #   4   5   6
+
+     Self-consistent Calculation
+
+      iter #   1 total cpu time :    16.6 secs   av.it.:   5.8
+      thresh= 1.000E-02 alpha_mix =  0.700 |ddv_scf|^2 =  1.641E-08
+
+      iter #   2 total cpu time :    17.5 secs   av.it.:  11.4
+      thresh= 1.281E-05 alpha_mix =  0.700 |ddv_scf|^2 =  5.871E-10
+
+      iter #   3 total cpu time :    18.3 secs   av.it.:  11.2
+      thresh= 2.423E-06 alpha_mix =  0.700 |ddv_scf|^2 =  2.682E-11
+
+      iter #  

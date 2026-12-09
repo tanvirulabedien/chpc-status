@@ -1,14 +1,22 @@
-# CHPC status, 2026-12-09T20:46Z (Wed Dec 09 13:46 MST)
+# CHPC status, 2026-12-09T21:48Z (Wed Dec 09 14:48 MST)
 
 ## Queue
 ```
 CLUSTER: granite
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
-   2747252 g15_1e-7_b12_44_   R        6:33  2-00:00:00 grn059
-   2747254  s15_1e-9_b12_m1   R    13:20:47  3-00:00:00 grn021
+   2784677         fp_AlNv2  PD        0:00  1-00:00:00 (Resources)
+   2784675         fp_GaNv2  PD        0:00  1-00:00:00 (Resources)
+   2784673         fp_SiCv2  PD        0:00  1-00:00:00 (Resources)
+   2784672         fp_InPv2  PD        0:00  1-00:00:00 (Resources)
+   2784671        fp_GaAsv2   R        3:39  1-00:00:00 grn034
+   2784667          fp_Siv2   R        5:28  1-00:00:00 grn052
+   2784668          fp_Gev2   R        5:28  1-00:00:00 grn057
+   2784670           fp_Cv2   R        5:28  1-00:00:00 grn055
+   2747252 g15_1e-7_b12_44_   R     1:08:10  2-00:00:00 grn059
+   2747254  s15_1e-9_b12_m1   R    14:22:24  3-00:00:00 grn021
 CLUSTER: notchpeak
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
-  17888541      chpc-status   R        0:05       10:00 notch309
+  17890099      chpc-status   R        0:08       10:00 notch308
 CLUSTER: kingspeak
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
 ```
@@ -99,13 +107,13 @@ mesh: 115536 cells, hot spot 4224 cells, bands 8, kappa 145.00 W/mK
   GMRES it 925 res 5.58e-12 t 5536s
 ```
 
-### conv15/swift_s15_1e-9_b12_m1_2747254.out  (12-09T20:29Z)
+### conv15/swift_s15_1e-9_b12_m1_2747254.out  (12-09T21:42Z)
 ```
 mesh: 924288 cells, hot spot 33792 cells, bands 8, kappa 145.00 W/mK
-  GMRES it 625 res 1.14e-07 t 47003s
+  GMRES it 675 res 7.20e-08 t 51328s
 ```
 
-### dft/AlN/BTE.out  (12-09T02:19Z)
+### dft/AlN/BTE.out  (12-09T21:44Z)
 ```
 Binary file /scratch/general/vast/u1477311/giftbte_repro/dft/AlN/BTE.out matches
 ```
@@ -197,6 +205,13 @@ stage=disp end Tue Dec  8 18:03:59 MST 2026
 stage=final start Tue Dec  8 18:11:55 MST 2026 grn021 np=16 sc=3 3 3 cutoff=-3
 kappa tensor (W/mK), RTA then converged:
 stage=final end Tue Dec  8 19:19:30 MST 2026
+```
+
+### dft/AlN/fp_fpq_AlN_2784425_4294967294.out  (12-09T21:44Z)
+```
+stage=final start Wed Dec  9 14:38:44 MST 2026 grn034 np=16 sc=3 3 3 cutoff=-3
+kappa tensor (W/mK), RTA then converged:
+stage=final end Wed Dec  9 14:44:44 MST 2026
 ```
 
 ### dft/AlN/matdyn.out  (12-08T22:40Z)
@@ -357,7 +372,40 @@ stage=final end Tue Dec  8 16:30:04 MST 2026
 ```
 ```
 
-### dft/GaAs/BTE.out  (12-09T03:17Z)
+### dft/Cv2/fp_fp_Cv2_2784670_4294967294.out  (12-09T21:43Z)
+```
+stage=prep start Wed Dec  9 14:43:15 MST 2026 grn055 np=16 sc=4 4 4 cutoff=-3
+relaxed |a| (A): [2.50131 2.50131 2.50131] volume A^3: 11.066
+```
+
+### dft/Cv2/ph.out  (12-09T21:48Z)
+```
+     Atomic displacements:
+     Atomic displacements:
+     Atomic displacements:
+     Atomic displacements:
+     Atomic displacements:
+     Atomic displacements:
+     Atomic displacements:
+```
+
+### dft/Cv2/relax.out  (12-09T21:43Z)
+```
+     Gradient error          =      8.2E-33 Ry/Bohr
+     Cell gradient error     =      1.6E-01 kbar
+     Energy error            =      1.2E-09 Ry
+     Gradient error          =      3.3E-32 Ry/Bohr
+     Cell gradient error     =      2.2E-01 kbar
+     Energy error            =      1.2E-09 Ry
+     Gradient error          =      0.0E+00 Ry/Bohr
+     Cell gradient error     =      2.2E-01 kbar
+```
+
+### dft/Cv2/scf.out  (12-09T21:43Z)
+```
+```
+
+### dft/GaAs/BTE.out  (12-09T21:39Z)
 ```
 Binary file /scratch/general/vast/u1477311/giftbte_repro/dft/GaAs/BTE.out matches
 ```
@@ -427,6 +475,13 @@ kappa tensor (W/mK), RTA then converged:
 stage=final end Tue Dec  8 20:17:32 MST 2026
 ```
 
+### dft/GaAs/fp_fpq_GaAs_2784421_4294967294.out  (12-09T21:39Z)
+```
+stage=final start Wed Dec  9 14:36:52 MST 2026 grn057 np=16 sc=4 4 4 cutoff=-3
+kappa tensor (W/mK), RTA then converged:
+stage=final end Wed Dec  9 14:39:21 MST 2026
+```
+
 ### dft/GaAs/matdyn.out  (12-08T21:06Z)
 ```
 ```
@@ -471,7 +526,34 @@ stage=final end Tue Dec  8 20:17:32 MST 2026
 ```
 ```
 
-### dft/GaN/BTE.out  (12-09T01:21Z)
+### dft/GaAsv2/fp_fp_GaAsv2_2784671_4294967294.out  (12-09T21:45Z)
+```
+stage=prep start Wed Dec  9 14:45:03 MST 2026 grn034 np=16 sc=4 4 4 cutoff=-4
+relaxed |a| (A): [3.96053 3.96053 3.96053] volume A^3: 43.9283
+```
+
+### dft/GaAsv2/ph.out  (12-09T21:48Z)
+```
+     Atomic displacements:
+```
+
+### dft/GaAsv2/relax.out  (12-09T21:45Z)
+```
+     Cell gradient error     =      5.4E-01 kbar
+     Energy error            =      4.0E-07 Ry
+     Gradient error          =      1.1E-30 Ry/Bohr
+     Cell gradient error     =      6.4E-03 kbar
+     Energy error            =      5.4E-11 Ry
+     Gradient error          =      7.9E-31 Ry/Bohr
+     Cell gradient error     =      4.1E-03 kbar
+     Final scf calculation at the relaxed structure.
+```
+
+### dft/GaAsv2/scf.out  (12-09T21:45Z)
+```
+```
+
+### dft/GaN/BTE.out  (12-09T21:40Z)
 ```
 Binary file /scratch/general/vast/u1477311/giftbte_repro/dft/GaN/BTE.out matches
 ```
@@ -563,6 +645,13 @@ stage=disp end Tue Dec  8 18:11:34 MST 2026
 stage=final start Tue Dec  8 18:18:32 MST 2026 grn034 np=16 sc=3 3 3 cutoff=-3
 kappa tensor (W/mK), RTA then converged:
 stage=final end Tue Dec  8 18:21:36 MST 2026
+```
+
+### dft/GaN/fp_fpq_GaN_2784424_4294967294.out  (12-09T21:40Z)
+```
+stage=final start Wed Dec  9 14:36:59 MST 2026 grn055 np=16 sc=3 3 3 cutoff=-3
+kappa tensor (W/mK), RTA then converged:
+stage=final end Wed Dec  9 14:40:01 MST 2026
 ```
 
 ### dft/GaN/matdyn.out  (12-08T22:52Z)
@@ -723,7 +812,35 @@ stage=final end Tue Dec  8 20:09:09 MST 2026
 ```
 ```
 
-### dft/InP/BTE.out  (12-09T02:31Z)
+### dft/Gev2/fp_fp_Gev2_2784668_4294967294.out  (12-09T21:43Z)
+```
+stage=prep start Wed Dec  9 14:43:15 MST 2026 grn057 np=16 sc=4 4 4 cutoff=-3
+relaxed |a| (A): [3.97362 3.97362 3.97362] volume A^3: 44.3655
+```
+
+### dft/Gev2/ph.out  (12-09T21:48Z)
+```
+     Atomic displacements:
+     Atomic displacements:
+```
+
+### dft/Gev2/relax.out  (12-09T21:43Z)
+```
+     Cell gradient error     =      9.8E-01 kbar
+     Energy error            =      1.4E-06 Ry
+     Gradient error          =      6.6E-31 Ry/Bohr
+     Cell gradient error     =      1.5E-02 kbar
+     Energy error            =      2.2E-10 Ry
+     Gradient error          =      2.6E-31 Ry/Bohr
+     Cell gradient error     =      1.0E-02 kbar
+     Final scf calculation at the relaxed structure.
+```
+
+### dft/Gev2/scf.out  (12-09T21:43Z)
+```
+```
+
+### dft/InP/BTE.out  (12-09T21:38Z)
 ```
 Binary file /scratch/general/vast/u1477311/giftbte_repro/dft/InP/BTE.out matches
 ```
@@ -793,6 +910,13 @@ kappa tensor (W/mK), RTA then converged:
 stage=final end Tue Dec  8 19:31:55 MST 2026
 ```
 
+### dft/InP/fp_fpq_InP_2784422_4294967294.out  (12-09T21:38Z)
+```
+stage=final start Wed Dec  9 14:36:44 MST 2026 grn034 np=16 sc=4 4 4 cutoff=-3
+kappa tensor (W/mK), RTA then converged:
+stage=final end Wed Dec  9 14:38:17 MST 2026
+```
+
 ### dft/InP/matdyn.out  (12-08T21:02Z)
 ```
 ```
@@ -842,9 +966,16 @@ stage=final end Tue Dec  8 19:31:55 MST 2026
 Binary file /scratch/general/vast/u1477311/giftbte_repro/dft/Si/BTE.out matches
 ```
 
-### dft/SiC/BTE.out  (12-09T00:29Z)
+### dft/SiC/BTE.out  (12-09T21:39Z)
 ```
 Binary file /scratch/general/vast/u1477311/giftbte_repro/dft/SiC/BTE.out matches
+```
+
+### dft/SiC/fp_fpq_SiC_2784423_4294967294.out  (12-09T21:39Z)
+```
+stage=final start Wed Dec  9 14:37:03 MST 2026 grn052 np=16 sc=4 4 4 cutoff=-3
+kappa tensor (W/mK), RTA then converged:
+stage=final end Wed Dec  9 14:39:36 MST 2026
 ```
 
 ### dft/SiC/fp_fp_SiC_2747242_4294967294.out  (12-08T20:02Z)
@@ -1065,6 +1196,38 @@ stage=final end Tue Dec  8 17:23:06 MST 2026
 ```
 ```
 
+### dft/Siv2/fp_fp_Siv2_2784667_4294967294.out  (12-09T21:43Z)
+```
+stage=prep start Wed Dec  9 14:43:16 MST 2026 grn052 np=16 sc=4 4 4 cutoff=-3
+relaxed |a| (A): [3.8142 3.8142 3.8142] volume A^3: 39.2371
+```
+
+### dft/Siv2/ph.out  (12-09T21:48Z)
+```
+     Atomic displacements:
+     Atomic displacements:
+     Atomic displacements:
+     Atomic displacements:
+     Atomic displacements:
+     Atomic displacements:
+```
+
+### dft/Siv2/relax.out  (12-09T21:43Z)
+```
+     Cell gradient error     =      9.6E-01 kbar
+     Energy error            =      8.6E-07 Ry
+     Gradient error          =      0.0E+00 Ry/Bohr
+     Cell gradient error     =      1.9E-03 kbar
+     Energy error            =      3.4E-12 Ry
+     Gradient error          =      4.1E-33 Ry/Bohr
+     Cell gradient error     =      9.6E-04 kbar
+     Final scf calculation at the relaxed structure.
+```
+
+### dft/Siv2/scf.out  (12-09T21:43Z)
+```
+```
+
 ### finfet_eq15/eq15_1e-7_1e-8_2740547.out  (12-08T05:39Z)
 ```
 wall=1572 iters=912 finished=1
@@ -1193,20 +1356,28 @@ dT_eq 52.993 dT_lat 52.864
 
 ## GiftBTE runs active in the last 2 hours (iterations, last residual)
 ```
-conv15/g_1e-7_b12_th4ph4_fine/run.log 5 Temperature:1.08949e-05
+conv15/g_1e-7_b12_th4ph4_fine/run.log 108 Temperature:2.05126e-06
 ```
 
 ## First-principles materials
 | material | relax | scf | phonons | dispersion | 3rd-order supercells | ShengBTE kappa (W/mK) |
 |---|---|---|---|---|---|---|
-| AlN | done | done | done | done | 92/92 | -0.1617776844+158 |
+| AlN | done | done | done | done | 92/92 | 0.2691730239E+03 |
+| AlNv2 |  |  |  |  |  |  |
 | C | done | done | done | done | 76/76 | 0.2417034176E+04 |
-| GaAs | done | done | done | done | 144/144 | 0.4022421568E+02 |
-| GaN | done | done | done | done | 92/92 | 0.5819501217E+02 |
+| Cv2 | done | done |  |  |  |  |
+| GaAs | done | done | done | done | 144/144 | 0.4012062874E+02 |
+| GaAsv2 | done | done |  |  |  |  |
+| GaN | done | done | done | done | 92/92 | 0.2230265626E+03 |
+| GaNv2 |  |  |  |  |  |  |
 | Ge | done | done | done | done | 76/76 | 0.5217915087E+02 |
-| InP | done | done | done | done | 144/144 | 0.4037042904E+02 |
+| Gev2 | done | done |  |  |  |  |
+| InP | done | done | done | done | 144/144 | 0.3919572656E+02 |
+| InPv2 |  |  |  |  |  |  |
 | Si | done | done | done | done | 76/76 | 0.1112709799E+03 |
-| SiC | done | done | done | done | 144/144 | 0.6204846503E+02 |
+| SiC | done | done | done | done | 144/144 | 0.9523331859E+02 |
+| SiCv2 |  |  |  |  |  |  |
+| Siv2 | done | done |  |  |  |  |
 
 ## Inbox (last 15 entries)
 ```

@@ -1,0 +1,55 @@
+{
+ "ibrav": 2,
+ "nq": [
+  6,
+  6,
+  6
+ ],
+ "sc": [
+  4,
+  4,
+  4
+ ],
+ "kpts": [
+  12,
+  12,
+  12
+ ],
+ "T": 300,
+ "sc_conv_thr": "1d-12",
+ "species": [
+  [
+   "Ge",
+   72.63,
+   "Ge.upf"
+  ]
+ ],
+ "celldm": {
+  "1": 10.66
+ },
+ "atoms": [
+  [
+   "Ge",
+   0,
+   0,
+   0
+  ],
+  [
+   "Ge",
+   0.25,
+   0.25,
+   0.25
+  ]
+ ],
+ "ecut": 90,
+ "cutoff": -3,
+ "ngrid": [
+  24,
+  24,
+  24
+ ],
+ "nchunk": 12,
+ "polar": false,
+ "system_extra": "occupations='smearing',smearing='mv',degauss=0.01",
+ "name": "Gev2"
+}
