@@ -1,30 +1,22 @@
-# CHPC status, 2026-12-09T01:38Z (Tue Dec 08 18:38 MST)
+# CHPC status, 2026-12-09T02:38Z (Tue Dec 08 19:38 MST)
 
 ## Queue
 ```
 CLUSTER: granite
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
    2747856        fp_GaAs_f  PD        0:00     6:00:00 (Dependency)
-   2747839         fp_InP_f  PD        0:00     6:00:00 (Dependency)
    2747717          fp_Ge_f  PD        0:00     6:00:00 (Dependency)
-   2748739         fp_AlN_f   R       26:23     6:00:00 grn021
-   2747256  s15_1e-8_b12_m1   R     3:56:48  3-00:00:00 grn056
- 2747855_7        fp_GaAs_d   R       57:08    12:00:00 grn059
- 2747855_6        fp_GaAs_d   R     1:05:11    12:00:00 grn063
- 2747838_7         fp_InP_d   R     1:06:22    12:00:00 grn021
- 2747838_6         fp_InP_d   R     1:08:19    12:00:00 grn052
- 2747855_5        fp_GaAs_d   R     1:16:10    12:00:00 grn063
- 2747716_6          fp_Ge_d   R     1:16:10    12:00:00 grn063
-   2747258  s15_1e-7_b12_m1   R     3:53:57  3-00:00:00 grn054
-   2747254  s15_1e-9_b12_m1   R     4:31:14  3-00:00:00 grn057
-   2747252 g15_1e-7_b12_44_   R     4:45:27  2-00:00:00 grn055
-   2747251 g15_1e-8_b12_44_   R     4:54:01  2-00:00:00 grn054
- 2747855_3        fp_GaAs_d   R       10:11    12:00:00 grn060
- 2747838_4         fp_InP_d   R       10:11    12:00:00 grn058
- 2747716_7          fp_Ge_d   R     1:12:49    12:00:00 grn058
+   2747256  s15_1e-8_b12_m1   R     4:57:27  3-00:00:00 grn056
+ 2747855_6        fp_GaAs_d   R     2:05:50    12:00:00 grn063
+ 2747855_5        fp_GaAs_d   R     2:16:49    12:00:00 grn063
+ 2747716_6          fp_Ge_d   R     2:16:49    12:00:00 grn063
+   2747258  s15_1e-7_b12_m1   R     4:54:36  3-00:00:00 grn054
+   2747254  s15_1e-9_b12_m1   R     5:31:53  3-00:00:00 grn057
+   2747252 g15_1e-7_b12_44_   R     5:46:06  2-00:00:00 grn055
+   2747251 g15_1e-8_b12_44_   R     5:54:40  2-00:00:00 grn054
 CLUSTER: notchpeak
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
-  17868712      chpc-status   R        0:06       10:00 notch082
+  17869727      chpc-status   R        0:05       10:00 notch082
 CLUSTER: kingspeak
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
 ```
@@ -78,11 +70,11 @@ mesh: 115536 cells, hot spot 4224 cells, bands 8, kappa 145.00 W/mK
   GMRES it 500 res 1.58e-08 t 2674s
 ```
 
-### conv15/swift_s15_1e-7_b12_m1_2747258.out  (12-09T01:20Z)
+### conv15/swift_s15_1e-7_b12_m1_2747258.out  (12-09T02:07Z)
 ```
 mesh: 924288 cells, hot spot 33792 cells, bands 8, kappa 145.00 W/mK
   if np.abs(error)/np.abs(ev[max_index]) < tol:
-  GMRES it 250 res 4.34e-04 t 12920s
+  GMRES it 300 res 5.98e-05 t 15734s
 ```
 
 ### conv15/swift_s15_1e-8_b12_m0_2747255.out  (12-08T21:41Z)
@@ -94,11 +86,11 @@ mesh: 115536 cells, hot spot 4224 cells, bands 8, kappa 145.00 W/mK
   GMRES it 175 res 3.04e-10 t 877s
 ```
 
-### conv15/swift_s15_1e-8_b12_m1_2747256.out  (12-09T01:22Z)
+### conv15/swift_s15_1e-8_b12_m1_2747256.out  (12-09T02:23Z)
 ```
 mesh: 924288 cells, hot spot 33792 cells, bands 8, kappa 145.00 W/mK
   if np.abs(error)/np.abs(ev[max_index]) < tol:
-  GMRES it 250 res 2.88e-09 t 13206s
+  GMRES it 325 res 3.31e-10 t 16878s
 ```
 
 ### conv15/swift_s15_1e-9_b12_m0_2747253.out  (12-09T00:36Z)
@@ -109,13 +101,13 @@ mesh: 115536 cells, hot spot 4224 cells, bands 8, kappa 145.00 W/mK
   GMRES it 925 res 5.58e-12 t 5536s
 ```
 
-### conv15/swift_s15_1e-9_b12_m1_2747254.out  (12-09T01:30Z)
+### conv15/swift_s15_1e-9_b12_m1_2747254.out  (12-09T02:31Z)
 ```
 mesh: 924288 cells, hot spot 33792 cells, bands 8, kappa 145.00 W/mK
-  GMRES it 325 res 2.37e-06 t 15745s
+  GMRES it 400 res 1.00e-06 t 19430s
 ```
 
-### dft/AlN/BTE.out  (12-09T01:38Z)
+### dft/AlN/BTE.out  (12-09T02:19Z)
 ```
 Binary file /scratch/general/vast/u1477311/giftbte_repro/dft/AlN/BTE.out matches
 ```
@@ -202,9 +194,11 @@ stage=disp start Tue Dec  8 17:58:17 MST 2026 grn052 np=16 sc=3 3 3 cutoff=-3
 stage=disp end Tue Dec  8 18:03:59 MST 2026
 ```
 
-### dft/AlN/fp_fp_AlN_f_2748739_4294967294.out  (12-09T01:11Z)
+### dft/AlN/fp_fp_AlN_f_2748739_4294967294.out  (12-09T02:19Z)
 ```
 stage=final start Tue Dec  8 18:11:55 MST 2026 grn021 np=16 sc=3 3 3 cutoff=-3
+kappa tensor (W/mK), RTA then converged:
+stage=final end Tue Dec  8 19:19:30 MST 2026
 ```
 
 ### dft/AlN/matdyn.out  (12-08T22:40Z)
@@ -393,9 +387,10 @@ stage=disp start Tue Dec  8 16:07:47 MST 2026 grn059 np=16 sc=4 4 4 cutoff=-3
 stage=disp end Tue Dec  8 17:40:55 MST 2026
 ```
 
-### dft/GaAs/fp_fp_GaAs_d_2747855_3.out  (12-09T01:36Z)
+### dft/GaAs/fp_fp_GaAs_d_2747855_3.out  (12-09T02:06Z)
 ```
 stage=disp start Tue Dec  8 18:28:12 MST 2026 grn060 np=16 sc=4 4 4 cutoff=-3
+stage=disp end Tue Dec  8 19:06:33 MST 2026
 ```
 
 ### dft/GaAs/fp_fp_GaAs_d_2747855_4.out  (12-09T01:10Z)
@@ -404,19 +399,20 @@ stage=disp start Tue Dec  8 16:53:14 MST 2026 grn054 np=16 sc=4 4 4 cutoff=-3
 stage=disp end Tue Dec  8 18:10:46 MST 2026
 ```
 
-### dft/GaAs/fp_fp_GaAs_d_2747855_5.out  (12-09T01:36Z)
+### dft/GaAs/fp_fp_GaAs_d_2747855_5.out  (12-09T02:30Z)
 ```
 stage=disp start Tue Dec  8 17:22:13 MST 2026 grn063 np=16 sc=4 4 4 cutoff=-3
 ```
 
-### dft/GaAs/fp_fp_GaAs_d_2747855_6.out  (12-09T01:37Z)
+### dft/GaAs/fp_fp_GaAs_d_2747855_6.out  (12-09T02:22Z)
 ```
 stage=disp start Tue Dec  8 17:33:08 MST 2026 grn063 np=16 sc=4 4 4 cutoff=-3
 ```
 
-### dft/GaAs/fp_fp_GaAs_d_2747855_7.out  (12-09T01:36Z)
+### dft/GaAs/fp_fp_GaAs_d_2747855_7.out  (12-09T02:06Z)
 ```
 stage=disp start Tue Dec  8 17:41:16 MST 2026 grn059 np=16 sc=4 4 4 cutoff=-3
+stage=disp end Tue Dec  8 19:06:47 MST 2026
 ```
 
 ### dft/GaAs/matdyn.out  (12-08T21:06Z)
@@ -643,14 +639,15 @@ stage=disp start Tue Dec  8 16:56:01 MST 2026 grn059 np=16 sc=4 4 4 cutoff=-3
 stage=disp end Tue Dec  8 18:22:40 MST 2026
 ```
 
-### dft/Ge/fp_fp_Ge_d_2747716_6.out  (12-09T01:36Z)
+### dft/Ge/fp_fp_Ge_d_2747716_6.out  (12-09T02:30Z)
 ```
 stage=disp start Tue Dec  8 17:22:13 MST 2026 grn063 np=16 sc=4 4 4 cutoff=-3
 ```
 
-### dft/Ge/fp_fp_Ge_d_2747716_7.out  (12-09T01:38Z)
+### dft/Ge/fp_fp_Ge_d_2747716_7.out  (12-09T01:47Z)
 ```
 stage=disp start Tue Dec  8 17:25:36 MST 2026 grn058 np=16 sc=4 4 4 cutoff=-3
+stage=disp end Tue Dec  8 18:47:01 MST 2026
 ```
 
 ### dft/Ge/matdyn.out  (12-08T20:52Z)
@@ -693,6 +690,11 @@ stage=disp start Tue Dec  8 17:25:36 MST 2026 grn058 np=16 sc=4 4 4 cutoff=-3
 ```
 ```
 
+### dft/InP/BTE.out  (12-09T02:31Z)
+```
+Binary file /scratch/general/vast/u1477311/giftbte_repro/dft/InP/BTE.out matches
+```
+
 ### dft/InP/fp_fp_InP_2747241_4294967294.out  (12-08T21:02Z)
 ```
 stage=prep start Tue Dec  8 12:48:59 MST 2026 grn056 np=16 sc=4 4 4 cutoff=-3
@@ -727,9 +729,10 @@ stage=disp start Tue Dec  8 16:24:55 MST 2026 grn059 np=16 sc=4 4 4 cutoff=-3
 stage=disp end Tue Dec  8 17:52:09 MST 2026
 ```
 
-### dft/InP/fp_fp_InP_d_2747838_4.out  (12-09T01:36Z)
+### dft/InP/fp_fp_InP_d_2747838_4.out  (12-09T02:05Z)
 ```
 stage=disp start Tue Dec  8 18:28:12 MST 2026 grn058 np=16 sc=4 4 4 cutoff=-3
+stage=disp end Tue Dec  8 19:05:31 MST 2026
 ```
 
 ### dft/InP/fp_fp_InP_d_2747838_5.out  (12-09T01:20Z)
@@ -738,14 +741,23 @@ stage=disp start Tue Dec  8 16:59:52 MST 2026 grn054 np=16 sc=4 4 4 cutoff=-3
 stage=disp end Tue Dec  8 18:20:21 MST 2026
 ```
 
-### dft/InP/fp_fp_InP_d_2747838_6.out  (12-09T01:36Z)
+### dft/InP/fp_fp_InP_d_2747838_6.out  (12-09T01:44Z)
 ```
 stage=disp start Tue Dec  8 17:30:11 MST 2026 grn052 np=16 sc=4 4 4 cutoff=-3
+stage=disp end Tue Dec  8 18:44:46 MST 2026
 ```
 
-### dft/InP/fp_fp_InP_d_2747838_7.out  (12-09T01:32Z)
+### dft/InP/fp_fp_InP_d_2747838_7.out  (12-09T02:30Z)
 ```
 stage=disp start Tue Dec  8 17:31:57 MST 2026 grn021 np=16 sc=4 4 4 cutoff=-3
+stage=disp end Tue Dec  8 19:30:10 MST 2026
+```
+
+### dft/InP/fp_fp_InP_f_2747839_4294967294.out  (12-09T02:31Z)
+```
+stage=final start Tue Dec  8 19:30:27 MST 2026 grn021 np=16 sc=4 4 4 cutoff=-3
+kappa tensor (W/mK), RTA then converged:
+stage=final end Tue Dec  8 19:31:55 MST 2026
 ```
 
 ### dft/InP/matdyn.out  (12-08T21:02Z)
@@ -765,6 +777,10 @@ stage=disp start Tue Dec  8 17:31:57 MST 2026 grn021 np=16 sc=4 4 4 cutoff=-3
 ```
 
 ### dft/InP/q2r.out  (12-08T21:02Z)
+```
+```
+
+### dft/InP/reap.out  (12-09T02:30Z)
 ```
 ```
 
@@ -1144,20 +1160,19 @@ dT_eq 52.993 dT_lat 52.864
 
 ## GiftBTE runs active in the last 2 hours (iterations, last residual)
 ```
-conv15/g_1e-7_b12_th4ph4_fine/run.log 469 Temperature:4.458e-07
-conv15/g_1e-8_b12_th4ph4_fine/run.log 412 Temperature:1.44955e-07
-conv15/g_1e-9_b12_th4ph4_fine/run.log 257 Temperature:9.87668e-09
+conv15/g_1e-7_b12_th4ph4_fine/run.log 571 Temperature:2.84468e-07
+conv15/g_1e-8_b12_th4ph4_fine/run.log 500 Temperature:3.96973e-08
 ```
 
 ## First-principles materials
 | material | relax | scf | phonons | dispersion | 3rd-order supercells | ShengBTE kappa (W/mK) |
 |---|---|---|---|---|---|---|
-| AlN | done | done | done | done | 92/92 | -0.7030680430E+49 |
+| AlN | done | done | done | done | 92/92 | -0.1617776844+158 |
 | C | done | done | done | done | 76/76 | 0.2417034176E+04 |
-| GaAs | done | done | done | done | 110/144 |  |
+| GaAs | done | done | done | done | 135/144 |  |
 | GaN | done | done | done | done | 92/92 | 0.5819501217E+02 |
-| Ge | done | done | done | done | 70/76 |  |
-| InP | done | done | done | done | 126/144 |  |
+| Ge | done | done | done | done | 74/76 |  |
+| InP | done | done | done | done | 144/144 | 0.4037042904E+02 |
 | Si | done | done | done | done | 76/76 | 0.1112709799E+03 |
 | SiC | done | done | done | done | 144/144 | 0.6204846503E+02 |
 
