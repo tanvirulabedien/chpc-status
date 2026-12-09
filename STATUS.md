@@ -1,28 +1,29 @@
-# CHPC status, 2026-12-09T03:39Z (Tue Dec 08 20:39 MST)
+# CHPC status, 2026-12-09T04:39Z (Tue Dec 08 21:39 MST)
 
 ## Queue
 ```
 CLUSTER: granite
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
-   2747258  s15_1e-7_b12_m1   R     5:55:01  3-00:00:00 grn054
-   2747254  s15_1e-9_b12_m1   R     6:32:18  3-00:00:00 grn057
-   2747252 g15_1e-7_b12_44_   R     6:46:31  2-00:00:00 grn055
-   2747251 g15_1e-8_b12_44_   R     6:55:05  2-00:00:00 grn054
+   2747258  s15_1e-7_b12_m1  PD        0:00  3-00:00:00 (Resources)
+   2747254  s15_1e-9_b12_m1  PD        0:00  3-00:00:00 (Resources)
+   2747252 g15_1e-7_b12_44_   R        5:12  2-00:00:00 grn021
 CLUSTER: notchpeak
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
-  17870994      chpc-status   R        0:04       10:00 notch082
+  17872252      chpc-status   R        0:05       10:00 notch081
 CLUSTER: kingspeak
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
 ```
 
 ## Job outputs changed in the last 3 days
 
-### conv15/g15_1e-7_b12_44_fine_2747252.out  (12-08T20:53Z)
+### conv15/g15_1e-7_b12_44_fine_2747252.out  (12-09T04:34Z)
 ```
 ```
 
-### conv15/g15_1e-8_b12_44_fine_2747251.out  (12-08T20:44Z)
+### conv15/g15_1e-8_b12_44_fine_2747251.out  (12-09T03:42Z)
 ```
+wall=25099 iters=594 finished=1
+dT_eq 13.021 dT_lat 13.528
 ```
 
 ### conv15/g15_1e-9_b12_24_coarse_2747248.out  (12-08T20:36Z)
@@ -64,11 +65,12 @@ mesh: 115536 cells, hot spot 4224 cells, bands 8, kappa 145.00 W/mK
   GMRES it 500 res 1.58e-08 t 2674s
 ```
 
-### conv15/swift_s15_1e-7_b12_m1_2747258.out  (12-09T03:10Z)
+### conv15/swift_s15_1e-7_b12_m1_2747258.out  (12-09T04:20Z)
 ```
 mesh: 924288 cells, hot spot 33792 cells, bands 8, kappa 145.00 W/mK
   if np.abs(error)/np.abs(ev[max_index]) < tol:
-  GMRES it 350 res 9.41e-06 t 19503s
+slurmstepd: error: *** JOB 2747258 ON grn054 CANCELLED AT 2026-12-08T21:20:34 DUE TO PREEMPTION ***
+  GMRES it 400 res 1.95e-06 t 22935s
 ```
 
 ### conv15/swift_s15_1e-8_b12_m0_2747255.out  (12-08T21:41Z)
@@ -97,10 +99,11 @@ mesh: 115536 cells, hot spot 4224 cells, bands 8, kappa 145.00 W/mK
   GMRES it 925 res 5.58e-12 t 5536s
 ```
 
-### conv15/swift_s15_1e-9_b12_m1_2747254.out  (12-09T03:32Z)
+### conv15/swift_s15_1e-9_b12_m1_2747254.out  (12-09T04:19Z)
 ```
 mesh: 924288 cells, hot spot 33792 cells, bands 8, kappa 145.00 W/mK
-  GMRES it 475 res 4.59e-07 t 23057s
+slurmstepd: error: *** JOB 2747254 ON grn057 CANCELLED AT 2026-12-08T21:19:23 DUE TO PREEMPTION ***
+  GMRES it 525 res 2.94e-07 t 25491s
 ```
 
 ### dft/AlN/BTE.out  (12-09T02:19Z)
@@ -1191,8 +1194,8 @@ dT_eq 52.993 dT_lat 52.864
 
 ## GiftBTE runs active in the last 2 hours (iterations, last residual)
 ```
-conv15/g_1e-7_b12_th4ph4_fine/run.log 672 Temperature:1.81181e-07
-conv15/g_1e-8_b12_th4ph4_fine/run.log 589 Temperature:1.07106e-08
+conv15/g_1e-7_b12_th4ph4_fine/run.log 2 Temperature:2.80058e-05
+conv15/g_1e-8_b12_th4ph4_fine/run.log 594 Temperature:9.95057e-09
 ```
 
 ## First-principles materials
