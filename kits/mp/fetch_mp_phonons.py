@@ -26,11 +26,19 @@ with MPRester(os.environ["MP_API_KEY"]) as m:
                     rec.setdefault("tried", []).append(f"{lab}: {repr(e)[:150]}")
             if bs is None:
                 raise RuntimeError("no phonon band structure")
-            rec.update(qpoints_frac=[list(map(float, q.frac_coords)) for q in bs.qpoints],
-                       qpoints_cart=[list(map(float, q.cart_coords)) for q in bs.qpoints],
-                       frequency_THz=[list(map(float, b)) for b in bs.bands],
-                       labels={k: list(map(float, v.frac_coords)) for k, v in getattr(bs, "labels_dict", {}).items()},
-                       rec_lattice=bs.lattrec.matrix.tolist(), bs_class=type(bs).__name__)
+            def strip(o):
+                if isinstance(o, dict):
+                    return {k: strip(v) for k, v in o.items() if "eigendisplacement" not in k and "eigenvector" not in k}
+                if isinstance(o, (list, tuple)):
+                    return [strip(v) for v in o]
+                if hasattr(o, "tolist"):
+                    return o.tolist()
+                if hasattr(o, "model_dump"):
+                    return strip(o.model_dump())
+                if hasattr(o, "as_dict"):
+                    return strip(o.as_dict())
+                return o if isinstance(o, (int, float, str, bool, type(None))) else str(o)
+            rec.update(bs_class=type(bs).__name__, raw=strip(bs))
         except Exception as e:
             rec["error"] = repr(e)[:500]; traceback.print_exc()
         json.dump(rec, open(f"{out}/{name}.json", "w"))
