@@ -1,0 +1,63 @@
+Dielectric constant in cartesian axis 
+
+          (       5.962795268       0.000000000      -0.000000000 )
+          (       0.000000000       5.962795272      -0.000000000 )
+          (      -0.000000000      -0.000000000       6.144978916 )
+
+          Effective charges (d Force / dE) in cartesian axis without acoustic sum rule applied (asr)
+
+           atom    1  Ga    Mean Z*:        2.69698
+      Ex  (        2.65002       -0.00000        0.00000 )
+      Ey  (       -0.00000        2.65002       -0.00000 )
+      Ez  (        0.00000        0.00000        2.79089 )
+           atom    2  Ga    Mean Z*:        2.69698
+      Ex  (        2.65002       -0.00000        0.00000 )
+      Ey  (        0.00000        2.65002       -0.00000 )
+      Ez  (        0.00000       -0.00000        2.79089 )
+           atom    3  N     Mean Z*:       -2.69740
+      Ex  (       -2.65059       -0.00000        0.00000 )
+      Ey  (        0.00000       -2.65059        0.00000 )
+      Ez  (        0.00000       -0.00000       -2.79100 )
+           atom    4  N     Mean Z*:       -2.69740
+      Ex  (       -2.65059       -0.00000        0.00000 )
+      Ey  (       -0.00000       -2.65059       -0.00000 )
+      Ez  (        0.00000       -0.00000       -2.79100 )
+
+          Effective charges Sum: Mean:       -0.00084
+             -0.00114       -0.00000        0.00000
+             -0.00000       -0.00114        0.00000
+              0.00000       -0.00000       -0.00022
+
+          Effective charges (d Force / dE) in cartesian axis with asr applied: 
+           atom    1  Ga    Mean Z*:        2.69719
+      E*x (        2.65031       -0.00000       -0.00000 )
+      E*y (       -0.00000        2.65031       -0.00000 )
+      E*z (        0.00000        0.00000        2.79095 )
+           atom    2  Ga    Mean Z*:        2.69719
+      E*x (        2.65031        0.00000        0.00000 )
+      E*y (        0.00000        2.65031       -0.00000 )
+      E*z (        0.00000       -0.00000        2.79095 )
+           atom    3  N     Mean Z*:       -2.69719
+      E*x (       -2.65031        0.00000       -0.00000 )
+      E*y (        0.00000       -2.65031        0.00000 )
+      E*z (       -0.00000       -0.00000       -2.79095 )
+           atom    4  N     Mean Z*:       -2.69719
+      E*x (       -2.65031       -0.00000       -0.00000 )
+      E*y (       -0.00000       -2.65031        0.00000 )
+      E*z (       -0.00000       -0.00000       -2.79095 )
+
+
+     Representation #   1 mode #   1
+
+     Self-consistent Calculation
+
+      iter #   1 total cpu time :   130.5 secs   av.it.:   8.1
+      thresh= 1.000E-02 alpha_mix =  0.700 |ddv_scf|^2 =  1.024E-06
+
+      iter #   2 total cpu time :   133.9 secs   av.it.:  14.6
+      thresh= 1.012E-04 alpha_mix =  0.700 |ddv_scf|^2 =  2.051E-08
+
+      iter #   3 total cpu time :   137.5 secs   av.it.:  15.4
+      thresh= 1.432E-05 alpha_mix =  0.700 |ddv_scf|^2 =  8.285E-10
+
+      iter #   4 total cpu time :   141.3 secs   av.it.:  1

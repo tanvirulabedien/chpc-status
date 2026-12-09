@@ -1,22 +1,24 @@
-# CHPC status, 2026-12-09T21:48Z (Wed Dec 09 14:48 MST)
+# CHPC status, 2026-12-09T22:49Z (Wed Dec 09 15:49 MST)
 
 ## Queue
 ```
 CLUSTER: granite
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
-   2784677         fp_AlNv2  PD        0:00  1-00:00:00 (Resources)
-   2784675         fp_GaNv2  PD        0:00  1-00:00:00 (Resources)
+   2785661        fp_Siv2_f  PD        0:00     6:00:00 (Dependency)
+   2785298         fp_Cv2_f  PD        0:00     6:00:00 (Dependency)
+2785297_[0         fp_Cv2_d  PD        0:00    12:00:00 (Resources)
+2785660_[0        fp_Siv2_d  PD        0:00    12:00:00 (Resources)
    2784673         fp_SiCv2  PD        0:00  1-00:00:00 (Resources)
-   2784672         fp_InPv2  PD        0:00  1-00:00:00 (Resources)
-   2784671        fp_GaAsv2   R        3:39  1-00:00:00 grn034
-   2784667          fp_Siv2   R        5:28  1-00:00:00 grn052
-   2784668          fp_Gev2   R        5:28  1-00:00:00 grn057
-   2784670           fp_Cv2   R        5:28  1-00:00:00 grn055
-   2747252 g15_1e-7_b12_44_   R     1:08:10  2-00:00:00 grn059
-   2747254  s15_1e-9_b12_m1   R    14:22:24  3-00:00:00 grn021
+   2784671        fp_GaAsv2  PD        0:00  1-00:00:00 (Resources)
+   2747254  s15_1e-9_b12_m1  PD        0:00  3-00:00:00 (Resources)
+   2784677         fp_AlNv2   R       39:59  1-00:00:00 grn052
+   2784675         fp_GaNv2   R       45:42  1-00:00:00 grn034
+   2784672         fp_InPv2   R       47:12  1-00:00:00 grn055
+   2784668          fp_Gev2   R     1:06:25  1-00:00:00 grn057
+   2747252 g15_1e-7_b12_44_   R     2:09:07  2-00:00:00 grn059
 CLUSTER: notchpeak
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
-  17890099      chpc-status   R        0:08       10:00 notch308
+  17891383      chpc-status   R        0:04       10:00 notch309
 CLUSTER: kingspeak
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
 ```
@@ -107,9 +109,10 @@ mesh: 115536 cells, hot spot 4224 cells, bands 8, kappa 145.00 W/mK
   GMRES it 925 res 5.58e-12 t 5536s
 ```
 
-### conv15/swift_s15_1e-9_b12_m1_2747254.out  (12-09T21:42Z)
+### conv15/swift_s15_1e-9_b12_m1_2747254.out  (12-09T22:11Z)
 ```
 mesh: 924288 cells, hot spot 33792 cells, bands 8, kappa 145.00 W/mK
+slurmstepd: error: *** JOB 2747254 ON grn021 CANCELLED AT 2026-12-09T15:11:03 DUE TO PREEMPTION ***
   GMRES it 675 res 7.20e-08 t 51328s
 ```
 
@@ -258,6 +261,38 @@ stage=final end Wed Dec  9 14:44:44 MST 2026
 ```
 ```
 
+### dft/AlNv2/fp_fp_AlNv2_2784677_4294967294.out  (12-09T22:10Z)
+```
+stage=prep start Wed Dec  9 15:09:39 MST 2026 grn052 np=16 sc=4 4 3 cutoff=-4
+relaxed |a| (A): [3.08206 3.08206 4.93331] volume A^3: 40.5836
+```
+
+### dft/AlNv2/ph.out  (12-09T22:49Z)
+```
+     Atomic displacements:
+     Atomic displacements:
+     Atomic displacements:
+     Atomic displacements:
+     Atomic displacements:
+     Atomic displacements:
+```
+
+### dft/AlNv2/relax.out  (12-09T22:10Z)
+```
+     Cell gradient error     =      1.3E-01 kbar
+     Energy error            =      4.7E-08 Ry
+     Gradient error          =      4.0E-07 Ry/Bohr
+     Cell gradient error     =      4.5E-04 kbar
+     Energy error            =      1.5E-12 Ry
+     Gradient error          =      1.7E-07 Ry/Bohr
+     Cell gradient error     =      8.4E-04 kbar
+     Final scf calculation at the relaxed structure.
+```
+
+### dft/AlNv2/scf.out  (12-09T22:10Z)
+```
+```
+
 ### dft/C/BTE.out  (12-08T23:30Z)
 ```
 Binary file /scratch/general/vast/u1477311/giftbte_repro/dft/C/BTE.out matches
@@ -372,13 +407,21 @@ stage=final end Tue Dec  8 16:30:04 MST 2026
 ```
 ```
 
-### dft/Cv2/fp_fp_Cv2_2784670_4294967294.out  (12-09T21:43Z)
+### dft/Cv2/fp_fp_Cv2_2784670_4294967294.out  (12-09T21:59Z)
 ```
 stage=prep start Wed Dec  9 14:43:15 MST 2026 grn055 np=16 sc=4 4 4 cutoff=-3
 relaxed |a| (A): [2.50131 2.50131 2.50131] volume A^3: 11.066
+harmonic done Wed Dec  9 14:59:28 MST 2026
+displacements: 76, array chunks: 8
+submitted disp array 2785297;granite and final 2785298;granite
+stage=prep end Wed Dec  9 14:59:46 MST 2026
 ```
 
-### dft/Cv2/ph.out  (12-09T21:48Z)
+### dft/Cv2/matdyn.out  (12-09T21:59Z)
+```
+```
+
+### dft/Cv2/ph.out  (12-09T21:59Z)
 ```
      Atomic displacements:
      Atomic displacements:
@@ -387,6 +430,11 @@ relaxed |a| (A): [2.50131 2.50131 2.50131] volume A^3: 11.066
      Atomic displacements:
      Atomic displacements:
      Atomic displacements:
+     Atomic displacements:
+```
+
+### dft/Cv2/q2r.out  (12-09T21:59Z)
+```
 ```
 
 ### dft/Cv2/relax.out  (12-09T21:43Z)
@@ -402,6 +450,10 @@ relaxed |a| (A): [2.50131 2.50131 2.50131] volume A^3: 11.066
 ```
 
 ### dft/Cv2/scf.out  (12-09T21:43Z)
+```
+```
+
+### dft/Cv2/sow.out  (12-09T21:59Z)
 ```
 ```
 
@@ -526,14 +578,17 @@ stage=final end Wed Dec  9 14:39:21 MST 2026
 ```
 ```
 
-### dft/GaAsv2/fp_fp_GaAsv2_2784671_4294967294.out  (12-09T21:45Z)
+### dft/GaAsv2/fp_fp_GaAsv2_2784671_4294967294.out  (12-09T22:03Z)
 ```
 stage=prep start Wed Dec  9 14:45:03 MST 2026 grn034 np=16 sc=4 4 4 cutoff=-4
 relaxed |a| (A): [3.96053 3.96053 3.96053] volume A^3: 43.9283
+slurmstepd: error: *** JOB 2784671 ON grn034 CANCELLED AT 2026-12-09T15:03:59 DUE TO PREEMPTION ***
 ```
 
-### dft/GaAsv2/ph.out  (12-09T21:48Z)
+### dft/GaAsv2/ph.out  (12-09T22:03Z)
 ```
+     Atomic displacements:
+     Atomic displacements:
      Atomic displacements:
 ```
 
@@ -698,6 +753,36 @@ stage=final end Wed Dec  9 14:40:01 MST 2026
 ```
 ```
 
+### dft/GaNv2/fp_fp_GaNv2_2784675_4294967294.out  (12-09T22:05Z)
+```
+stage=prep start Wed Dec  9 15:03:56 MST 2026 grn034 np=16 sc=4 4 3 cutoff=-4
+relaxed |a| (A): [3.21927 3.21927 5.2442 ] volume A^3: 47.0678
+```
+
+### dft/GaNv2/ph.out  (12-09T22:49Z)
+```
+     Atomic displacements:
+     Atomic displacements:
+     Atomic displacements:
+     Atomic displacements:
+```
+
+### dft/GaNv2/relax.out  (12-09T22:05Z)
+```
+     Gradient error          =      2.8E-05 Ry/Bohr
+     Cell gradient error     =      1.6E-01 kbar
+     Energy error            =      1.1E-08 Ry
+     Gradient error          =      1.2E-05 Ry/Bohr
+     Cell gradient error     =      1.5E-02 kbar
+     Energy error            =      5.9E-10 Ry
+     Gradient error          =      6.7E-06 Ry/Bohr
+     Cell gradient error     =      6.2E-03 kbar
+```
+
+### dft/GaNv2/scf.out  (12-09T22:05Z)
+```
+```
+
 ### dft/Ge/BTE.out  (12-09T03:09Z)
 ```
 Binary file /scratch/general/vast/u1477311/giftbte_repro/dft/Ge/BTE.out matches
@@ -818,8 +903,13 @@ stage=prep start Wed Dec  9 14:43:15 MST 2026 grn057 np=16 sc=4 4 4 cutoff=-3
 relaxed |a| (A): [3.97362 3.97362 3.97362] volume A^3: 44.3655
 ```
 
-### dft/Gev2/ph.out  (12-09T21:48Z)
+### dft/Gev2/ph.out  (12-09T22:49Z)
 ```
+     Atomic displacements:
+     Atomic displacements:
+     Atomic displacements:
+     Atomic displacements:
+     Atomic displacements:
      Atomic displacements:
      Atomic displacements:
 ```
@@ -961,6 +1051,39 @@ stage=final end Wed Dec  9 14:38:17 MST 2026
 ```
 ```
 
+### dft/InPv2/fp_fp_InPv2_2784672_4294967294.out  (12-09T22:03Z)
+```
+stage=prep start Wed Dec  9 15:02:45 MST 2026 grn055 np=16 sc=4 4 4 cutoff=-4
+relaxed |a| (A): [4.11732 4.11732 4.11732] volume A^3: 49.3547
+```
+
+### dft/InPv2/ph.out  (12-09T22:49Z)
+```
+     Atomic displacements:
+     Atomic displacements:
+     Atomic displacements:
+     Atomic displacements:
+     Atomic displacements:
+     Atomic displacements:
+     Atomic displacements:
+```
+
+### dft/InPv2/relax.out  (12-09T22:03Z)
+```
+     Cell gradient error     =      3.2E-01 kbar
+     Energy error            =      1.7E-07 Ry
+     Gradient error          =      1.3E-31 Ry/Bohr
+     Cell gradient error     =      1.6E-03 kbar
+     Energy error            =      6.8E-12 Ry
+     Gradient error          =      9.9E-32 Ry/Bohr
+     Cell gradient error     =      1.0E-03 kbar
+     Final scf calculation at the relaxed structure.
+```
+
+### dft/InPv2/scf.out  (12-09T22:03Z)
+```
+```
+
 ### dft/Si/BTE.out  (12-09T00:23Z)
 ```
 Binary file /scratch/general/vast/u1477311/giftbte_repro/dft/Si/BTE.out matches
@@ -1087,6 +1210,39 @@ stage=final end Tue Dec  8 17:29:48 MST 2026
 ```
 ```
 
+### dft/SiCv2/fp_fp_SiCv2_2784673_4294967294.out  (12-09T22:11Z)
+```
+stage=prep start Wed Dec  9 15:03:15 MST 2026 grn021 np=16 sc=4 4 4 cutoff=-4
+relaxed |a| (A): [3.05865 3.05865 3.05865] volume A^3: 20.2336
+slurmstepd: error: *** JOB 2784673 ON grn021 CANCELLED AT 2026-12-09T15:11:22 DUE TO PREEMPTION ***
+```
+
+### dft/SiCv2/ph.out  (12-09T22:11Z)
+```
+     Atomic displacements:
+     Atomic displacements:
+     Atomic displacements:
+     Atomic displacements:
+     Atomic displacements:
+     Atomic displacements:
+```
+
+### dft/SiCv2/relax.out  (12-09T22:03Z)
+```
+     Cell gradient error     =      3.2E+00 kbar
+     Energy error            =      2.0E-06 Ry
+     Gradient error          =      4.1E-33 Ry/Bohr
+     Cell gradient error     =      4.2E-02 kbar
+     Energy error            =      3.5E-10 Ry
+     Gradient error          =      0.0E+00 Ry/Bohr
+     Cell gradient error     =      6.9E-03 kbar
+     Final scf calculation at the relaxed structure.
+```
+
+### dft/SiCv2/scf.out  (12-09T22:03Z)
+```
+```
+
 ### dft/Si/fp_fp_Si_2747238_4294967294.out  (12-08T20:01Z)
 ```
 stage=prep start Tue Dec  8 12:49:00 MST 2026 grn034 np=16 sc=4 4 4 cutoff=-3
@@ -1196,13 +1352,21 @@ stage=final end Tue Dec  8 17:23:06 MST 2026
 ```
 ```
 
-### dft/Siv2/fp_fp_Siv2_2784667_4294967294.out  (12-09T21:43Z)
+### dft/Siv2/fp_fp_Siv2_2784667_4294967294.out  (12-09T22:09Z)
 ```
 stage=prep start Wed Dec  9 14:43:16 MST 2026 grn052 np=16 sc=4 4 4 cutoff=-3
 relaxed |a| (A): [3.8142 3.8142 3.8142] volume A^3: 39.2371
+harmonic done Wed Dec  9 15:09:06 MST 2026
+displacements: 76, array chunks: 8
+submitted disp array 2785660;granite and final 2785661;granite
+stage=prep end Wed Dec  9 15:09:21 MST 2026
 ```
 
-### dft/Siv2/ph.out  (12-09T21:48Z)
+### dft/Siv2/matdyn.out  (12-09T22:09Z)
+```
+```
+
+### dft/Siv2/ph.out  (12-09T22:09Z)
 ```
      Atomic displacements:
      Atomic displacements:
@@ -1210,6 +1374,12 @@ relaxed |a| (A): [3.8142 3.8142 3.8142] volume A^3: 39.2371
      Atomic displacements:
      Atomic displacements:
      Atomic displacements:
+     Atomic displacements:
+     Atomic displacements:
+```
+
+### dft/Siv2/q2r.out  (12-09T22:09Z)
+```
 ```
 
 ### dft/Siv2/relax.out  (12-09T21:43Z)
@@ -1225,6 +1395,10 @@ relaxed |a| (A): [3.8142 3.8142 3.8142] volume A^3: 39.2371
 ```
 
 ### dft/Siv2/scf.out  (12-09T21:43Z)
+```
+```
+
+### dft/Siv2/sow.out  (12-09T22:09Z)
 ```
 ```
 
@@ -1356,28 +1530,28 @@ dT_eq 52.993 dT_lat 52.864
 
 ## GiftBTE runs active in the last 2 hours (iterations, last residual)
 ```
-conv15/g_1e-7_b12_th4ph4_fine/run.log 108 Temperature:2.05126e-06
+conv15/g_1e-7_b12_th4ph4_fine/run.log 211 Temperature:1.31037e-06
 ```
 
 ## First-principles materials
 | material | relax | scf | phonons | dispersion | 3rd-order supercells | ShengBTE kappa (W/mK) |
 |---|---|---|---|---|---|---|
 | AlN | done | done | done | done | 92/92 | 0.2691730239E+03 |
-| AlNv2 |  |  |  |  |  |  |
+| AlNv2 | done | done |  |  |  |  |
 | C | done | done | done | done | 76/76 | 0.2417034176E+04 |
-| Cv2 | done | done |  |  |  |  |
+| Cv2 | done | done | done | done | 0/76 |  |
 | GaAs | done | done | done | done | 144/144 | 0.4012062874E+02 |
 | GaAsv2 | done | done |  |  |  |  |
 | GaN | done | done | done | done | 92/92 | 0.2230265626E+03 |
-| GaNv2 |  |  |  |  |  |  |
+| GaNv2 | done | done |  |  |  |  |
 | Ge | done | done | done | done | 76/76 | 0.5217915087E+02 |
 | Gev2 | done | done |  |  |  |  |
 | InP | done | done | done | done | 144/144 | 0.3919572656E+02 |
-| InPv2 |  |  |  |  |  |  |
+| InPv2 | done | done |  |  |  |  |
 | Si | done | done | done | done | 76/76 | 0.1112709799E+03 |
 | SiC | done | done | done | done | 144/144 | 0.9523331859E+02 |
-| SiCv2 |  |  |  |  |  |  |
-| Siv2 | done | done |  |  |  |  |
+| SiCv2 | done | done |  |  |  |  |
+| Siv2 | done | done | done | done | 0/76 |  |
 
 ## Inbox (last 15 entries)
 ```
