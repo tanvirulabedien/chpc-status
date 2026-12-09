@@ -45,5 +45,21 @@ else
   [ -s BTE.qpoints ] || mpirun -np $NP ShengBTE > BTE.out 2> BTE.err
   echo "kappa tensor (W/mK), RTA then converged:"; d=$(ls -d T*K | head -1); head -n 1 $d/BTE.kappa_tensor 2>/dev/null || true
   tail -n 1 $d/BTE.kappa_tensor 2>/dev/null || true; tail -n 1 $d/BTE.kappa_scalar 2>/dev/null || true
+  # convergence (as in the reference paper): denser q-grid, then smaller Gaussian smearing on the dense grid
+  read G1 G2 G3 < <($PY -c "import json;print(*json.load(open('spec.json'))['ngrid'])")
+  H1=$(( (G1*4+2)/3 )); H2=$(( (G2*4+2)/3 )); H3=$(( (G3*4+2)/3 ))
+  for v in "base $G1 $G2 $G3 1.0" "qdense $H1 $H2 $H3 1.0" "smear05 $H1 $H2 $H3 0.5"; do
+    set -- $v; c=conv_$1
+    if [ "$1" != base ]; then
+      mkdir -p $c; ln -sf ../espresso.ifc2 $c/; ln -sf ../FORCE_CONSTANTS_3RD $c/
+      sed -e "s/ngrid(:)=[0-9 ]*,/ngrid(:)=$2 $3 $4,/" -e "s/scalebroad=[0-9.]*/scalebroad=$5/" CONTROL > $c/CONTROL
+      ( cd $c; [ -s BTE.qpoints ] || mpirun -np $NP ShengBTE > BTE.out 2> BTE.err ) || true
+      f=$c/$(cd $c && ls -d T*K 2>/dev/null | head -1)/BTE.kappa_tensor
+    else
+      f=$d/BTE.kappa_tensor
+    fi
+    [ -s "$f" ] && echo "$1 ngrid=$2x$3x$4 scalebroad=$5 kxx=$(tail -n1 $f | awk '{print $2}') kzz=$(tail -n1 $f | awk '{print $10}')"
+  done > kappa_conv.txt
+  cat kappa_conv.txt
 fi
 echo "stage=$ST end $(date)"
