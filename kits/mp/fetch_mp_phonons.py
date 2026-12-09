@@ -13,11 +13,17 @@ with MPRester(os.environ["MP_API_KEY"]) as m:
             s = m.get_structure_by_material_id(mid)
             rec.update(formula=s.composition.reduced_formula, lattice_abc=list(s.lattice.abc), spacegroup=s.get_space_group_info()[0])
             bs = None
-            for meth in ("dfpt", "phonopy"):
+            calls = [("default", lambda: m.get_phonon_bandstructure_by_material_id(mid))]
+            ph = getattr(getattr(m, "materials", None), "phonon", None)
+            for meth in ("phonopy", "dfpt", "pheasy"):
+                for fn in ("get_bandstructure_from_material_id", "get_bandstructure_from_task_id"):
+                    if ph is not None and hasattr(ph, fn):
+                        calls.append((f"{fn}:{meth}", lambda fn=fn, meth=meth: getattr(ph, fn)(mid, phonon_method=meth)))
+            for lab, call in calls:
                 try:
-                    bs = m.get_phonon_bandstructure_by_material_id(mid, phonon_method=meth); rec["method"] = meth; break
+                    bs = call(); rec["method"] = lab; break
                 except Exception as e:
-                    rec.setdefault("tried", []).append(f"{meth}: {repr(e)[:150]}")
+                    rec.setdefault("tried", []).append(f"{lab}: {repr(e)[:150]}")
             if bs is None:
                 raise RuntimeError("no phonon band structure")
             rec.update(qpoints_frac=[list(map(float, q.frac_coords)) for q in bs.qpoints],
