@@ -1,21 +1,21 @@
-# CHPC status, 2026-12-09T19:45Z (Wed Dec 09 12:45 MST)
+# CHPC status, 2026-12-09T20:46Z (Wed Dec 09 13:46 MST)
 
 ## Queue
 ```
 CLUSTER: granite
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
-   2747252 g15_1e-7_b12_44_   R     2:03:46  2-00:00:00 grn053
-   2747254  s15_1e-9_b12_m1   R    12:19:46  3-00:00:00 grn021
+   2747252 g15_1e-7_b12_44_   R        6:33  2-00:00:00 grn059
+   2747254  s15_1e-9_b12_m1   R    13:20:47  3-00:00:00 grn021
 CLUSTER: notchpeak
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
-  17886105      chpc-status   R        0:04       10:00 notch308
+  17888541      chpc-status   R        0:05       10:00 notch309
 CLUSTER: kingspeak
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
 ```
 
 ## Job outputs changed in the last 3 days
 
-### conv15/g15_1e-7_b12_44_fine_2747252.out  (12-09T17:42Z)
+### conv15/g15_1e-7_b12_44_fine_2747252.out  (12-09T20:40Z)
 ```
 ```
 
@@ -99,10 +99,10 @@ mesh: 115536 cells, hot spot 4224 cells, bands 8, kappa 145.00 W/mK
   GMRES it 925 res 5.58e-12 t 5536s
 ```
 
-### conv15/swift_s15_1e-9_b12_m1_2747254.out  (12-09T19:24Z)
+### conv15/swift_s15_1e-9_b12_m1_2747254.out  (12-09T20:29Z)
 ```
 mesh: 924288 cells, hot spot 33792 cells, bands 8, kappa 145.00 W/mK
-  GMRES it 575 res 1.81e-07 t 43061s
+  GMRES it 625 res 1.14e-07 t 47003s
 ```
 
 ### dft/AlN/BTE.out  (12-09T02:19Z)
@@ -1193,7 +1193,7 @@ dT_eq 52.993 dT_lat 52.864
 
 ## GiftBTE runs active in the last 2 hours (iterations, last residual)
 ```
-conv15/g_1e-7_b12_th4ph4_fine/run.log 134 Temperature:1.80647e-06
+conv15/g_1e-7_b12_th4ph4_fine/run.log 5 Temperature:1.08949e-05
 ```
 
 ## First-principles materials
