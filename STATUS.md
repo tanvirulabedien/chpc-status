@@ -1,15 +1,15 @@
-# CHPC status, 2026-12-09T09:41Z (Wed Dec 09 02:41 MST)
+# CHPC status, 2026-12-09T10:42Z (Wed Dec 09 03:42 MST)
 
 ## Queue
 ```
 CLUSTER: granite
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
-   2747254  s15_1e-9_b12_m1   R     2:15:41  3-00:00:00 grn021
-   2747258  s15_1e-7_b12_m1   R     3:33:09  3-00:00:00 grn058
-   2747252 g15_1e-7_b12_44_   R     5:07:19  2-00:00:00 grn021
+   2747254  s15_1e-9_b12_m1   R     3:16:07  3-00:00:00 grn021
+   2747258  s15_1e-7_b12_m1   R     4:33:35  3-00:00:00 grn058
+   2747252 g15_1e-7_b12_44_   R     6:07:45  2-00:00:00 grn021
 CLUSTER: notchpeak
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
-  17877861      chpc-status   R        0:04       10:00 notch309
+  17878573      chpc-status   R        0:03       10:00 notch308
 CLUSTER: kingspeak
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
 ```
@@ -65,11 +65,11 @@ mesh: 115536 cells, hot spot 4224 cells, bands 8, kappa 145.00 W/mK
   GMRES it 500 res 1.58e-08 t 2674s
 ```
 
-### conv15/swift_s15_1e-7_b12_m1_2747258.out  (12-09T09:40Z)
+### conv15/swift_s15_1e-7_b12_m1_2747258.out  (12-09T10:30Z)
 ```
 mesh: 924288 cells, hot spot 33792 cells, bands 8, kappa 145.00 W/mK
   if np.abs(error)/np.abs(ev[max_index]) < tol:
-  GMRES it 225 res 8.29e-04 t 12699s
+  GMRES it 275 res 1.58e-04 t 15699s
 ```
 
 ### conv15/swift_s15_1e-8_b12_m0_2747255.out  (12-08T21:41Z)
@@ -98,10 +98,10 @@ mesh: 115536 cells, hot spot 4224 cells, bands 8, kappa 145.00 W/mK
   GMRES it 925 res 5.58e-12 t 5536s
 ```
 
-### conv15/swift_s15_1e-9_b12_m1_2747254.out  (12-09T08:57Z)
+### conv15/swift_s15_1e-9_b12_m1_2747254.out  (12-09T10:21Z)
 ```
 mesh: 924288 cells, hot spot 33792 cells, bands 8, kappa 145.00 W/mK
-  GMRES it 50 res 2.75e-04 t 5438s
+  GMRES it 100 res 5.63e-05 t 10499s
 ```
 
 ### dft/AlN/BTE.out  (12-09T02:19Z)
@@ -1192,7 +1192,7 @@ dT_eq 52.993 dT_lat 52.864
 
 ## GiftBTE runs active in the last 2 hours (iterations, last residual)
 ```
-conv15/g_1e-7_b12_th4ph4_fine/run.log 452 Temperature:4.80032e-07
+conv15/g_1e-7_b12_th4ph4_fine/run.log 542 Temperature:3.23484e-07
 ```
 
 ## First-principles materials
