@@ -1,0 +1,1 @@
+{"material": "AlN", "mp_id": "mp-661", "formula": "AlN", "lattice_abc": [3.128588, 3.128588271953502, 5.016955], "spacegroup": "P6_3mc", "error": "TypeError(\"PhononBSPlotter only works with PhononBandStructureSymmLine objects. A PhononBandStructure object (on a uniform grid for instance and not along symmetry lines won't work)\")"}

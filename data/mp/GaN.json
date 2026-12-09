@@ -1,0 +1,1 @@
+{"material": "GaN", "mp_id": "mp-804", "formula": "GaN", "lattice_abc": [3.18892989, 3.188930917049292, 5.19235725], "spacegroup": "P6_3mc", "error": "TypeError(\"PhononBSPlotter only works with PhononBandStructureSymmLine objects. A PhononBandStructure object (on a uniform grid for instance and not along symmetry lines won't work)\")"}

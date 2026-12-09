@@ -1,0 +1,1 @@
+{"material": "Ge", "mp_id": "mp-32", "formula": "Ge", "lattice_abc": [4.012728410993222, 4.012727856438068, 4.01272831], "spacegroup": "Fd-3m", "error": "MPRestError('No phonon bandstructure data found for material ID: mp-32 and phonon method: dfpt.')"}

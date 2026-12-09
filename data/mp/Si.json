@@ -1,0 +1,1 @@
+{"material": "Si", "mp_id": "mp-149", "formula": "Si", "lattice_abc": [3.8492784033699095, 3.8492794116013456, 3.849278], "spacegroup": "Fd-3m", "error": "TypeError(\"PhononBSPlotter only works with PhononBandStructureSymmLine objects. A PhononBandStructure object (on a uniform grid for instance and not along symmetry lines won't work)\")"}
