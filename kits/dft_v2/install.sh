@@ -13,7 +13,7 @@ SUB="-M granite -p granite-guest -A fengt -q granite-guest"
 cd $D
 cp $KIT/fpkit2.py $D/fpkit2.py
 # ---------- 1) quick ShengBTE-only rerun with Born charges
-for m in GaAs InP SiC GaN AlN; do
+for m in $([ "${SKIP_QUICK:-0}" = 1 ] || echo GaAs InP SiC GaN AlN); do
   [ -s $D/$m/FORCE_CONSTANTS_3RD ] || { echo "$m: no FORCE_CONSTANTS_3RD, skipped"; continue; }
   ( cd $D/$m
     if ! grep -q "born(" CONTROL; then
