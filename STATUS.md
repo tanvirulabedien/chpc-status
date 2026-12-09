@@ -1,24 +1,24 @@
-# CHPC status, 2026-12-09T22:49Z (Wed Dec 09 15:49 MST)
+# CHPC status, 2026-12-09T23:50Z (Wed Dec 09 16:50 MST)
 
 ## Queue
 ```
 CLUSTER: granite
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
    2785661        fp_Siv2_f  PD        0:00     6:00:00 (Dependency)
-   2785298         fp_Cv2_f  PD        0:00     6:00:00 (Dependency)
-2785297_[0         fp_Cv2_d  PD        0:00    12:00:00 (Resources)
-2785660_[0        fp_Siv2_d  PD        0:00    12:00:00 (Resources)
+   2785298         fp_Cv2_f  PD        0:00     6:00:00 (Resources)
    2784673         fp_SiCv2  PD        0:00  1-00:00:00 (Resources)
-   2784671        fp_GaAsv2  PD        0:00  1-00:00:00 (Resources)
    2747254  s15_1e-9_b12_m1  PD        0:00  3-00:00:00 (Resources)
-   2784677         fp_AlNv2   R       39:59  1-00:00:00 grn052
-   2784675         fp_GaNv2   R       45:42  1-00:00:00 grn034
-   2784672         fp_InPv2   R       47:12  1-00:00:00 grn055
-   2784668          fp_Gev2   R     1:06:25  1-00:00:00 grn057
-   2747252 g15_1e-7_b12_44_   R     2:09:07  2-00:00:00 grn059
+2785660_[2        fp_Siv2_d  PD        0:00    12:00:00 (Resources)
+ 2785660_1        fp_Siv2_d   R        6:44    12:00:00 grn052
+   2784671        fp_GaAsv2   R        9:57  1-00:00:00 grn056
+   2784677         fp_AlNv2   R     1:40:43  1-00:00:00 grn052
+   2784675         fp_GaNv2   R     1:46:26  1-00:00:00 grn034
+   2784672         fp_InPv2   R     1:47:56  1-00:00:00 grn055
+   2784668          fp_Gev2   R     2:07:09  1-00:00:00 grn057
+   2747252 g15_1e-7_b12_44_   R     3:09:51  2-00:00:00 grn059
 CLUSTER: notchpeak
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
-  17891383      chpc-status   R        0:04       10:00 notch309
+  17892717      chpc-status   R        0:11       10:00 notch309
 CLUSTER: kingspeak
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
 ```
@@ -267,8 +267,10 @@ stage=prep start Wed Dec  9 15:09:39 MST 2026 grn052 np=16 sc=4 4 3 cutoff=-4
 relaxed |a| (A): [3.08206 3.08206 4.93331] volume A^3: 40.5836
 ```
 
-### dft/AlNv2/ph.out  (12-09T22:49Z)
+### dft/AlNv2/ph.out  (12-09T23:50Z)
 ```
+     Atomic displacements:
+     Atomic displacements:
      Atomic displacements:
      Atomic displacements:
      Atomic displacements:
@@ -415,6 +417,54 @@ harmonic done Wed Dec  9 14:59:28 MST 2026
 displacements: 76, array chunks: 8
 submitted disp array 2785297;granite and final 2785298;granite
 stage=prep end Wed Dec  9 14:59:46 MST 2026
+```
+
+### dft/Cv2/fp_fp_Cv2_d_2785297_0.out  (12-09T23:22Z)
+```
+stage=disp start Wed Dec  9 16:18:31 MST 2026 grn056 np=16 sc=4 4 4 cutoff=-3
+stage=disp end Wed Dec  9 16:22:28 MST 2026
+```
+
+### dft/Cv2/fp_fp_Cv2_d_2785297_1.out  (12-09T23:22Z)
+```
+stage=disp start Wed Dec  9 16:18:47 MST 2026 grn056 np=16 sc=4 4 4 cutoff=-3
+stage=disp end Wed Dec  9 16:22:53 MST 2026
+```
+
+### dft/Cv2/fp_fp_Cv2_d_2785297_2.out  (12-09T23:26Z)
+```
+stage=disp start Wed Dec  9 16:22:47 MST 2026 grn056 np=16 sc=4 4 4 cutoff=-3
+stage=disp end Wed Dec  9 16:26:35 MST 2026
+```
+
+### dft/Cv2/fp_fp_Cv2_d_2785297_3.out  (12-09T23:27Z)
+```
+stage=disp start Wed Dec  9 16:23:23 MST 2026 grn056 np=16 sc=4 4 4 cutoff=-3
+stage=disp end Wed Dec  9 16:27:20 MST 2026
+```
+
+### dft/Cv2/fp_fp_Cv2_d_2785297_4.out  (12-09T23:29Z)
+```
+stage=disp start Wed Dec  9 16:25:52 MST 2026 grn052 np=16 sc=4 4 4 cutoff=-3
+stage=disp end Wed Dec  9 16:29:08 MST 2026
+```
+
+### dft/Cv2/fp_fp_Cv2_d_2785297_5.out  (12-09T23:30Z)
+```
+stage=disp start Wed Dec  9 16:26:54 MST 2026 grn056 np=16 sc=4 4 4 cutoff=-3
+stage=disp end Wed Dec  9 16:30:13 MST 2026
+```
+
+### dft/Cv2/fp_fp_Cv2_d_2785297_6.out  (12-09T23:43Z)
+```
+stage=disp start Wed Dec  9 16:39:45 MST 2026 grn052 np=16 sc=4 4 4 cutoff=-3
+stage=disp end Wed Dec  9 16:43:15 MST 2026
+```
+
+### dft/Cv2/fp_fp_Cv2_d_2785297_7.out  (12-09T23:49Z)
+```
+stage=disp start Wed Dec  9 16:45:58 MST 2026 grn056 np=16 sc=4 4 4 cutoff=-3
+stage=disp end Wed Dec  9 16:49:47 MST 2026
 ```
 
 ### dft/Cv2/matdyn.out  (12-09T21:59Z)
@@ -578,16 +628,14 @@ stage=final end Wed Dec  9 14:39:21 MST 2026
 ```
 ```
 
-### dft/GaAsv2/fp_fp_GaAsv2_2784671_4294967294.out  (12-09T22:03Z)
+### dft/GaAsv2/fp_fp_GaAsv2_2784671_4294967294.out  (12-09T23:40Z)
 ```
-stage=prep start Wed Dec  9 14:45:03 MST 2026 grn034 np=16 sc=4 4 4 cutoff=-4
+stage=prep start Wed Dec  9 16:40:38 MST 2026 grn056 np=16 sc=4 4 4 cutoff=-4
 relaxed |a| (A): [3.96053 3.96053 3.96053] volume A^3: 43.9283
-slurmstepd: error: *** JOB 2784671 ON grn034 CANCELLED AT 2026-12-09T15:03:59 DUE TO PREEMPTION ***
 ```
 
-### dft/GaAsv2/ph.out  (12-09T22:03Z)
+### dft/GaAsv2/ph.out  (12-09T23:50Z)
 ```
-     Atomic displacements:
      Atomic displacements:
      Atomic displacements:
 ```
@@ -759,8 +807,9 @@ stage=prep start Wed Dec  9 15:03:56 MST 2026 grn034 np=16 sc=4 4 3 cutoff=-4
 relaxed |a| (A): [3.21927 3.21927 5.2442 ] volume A^3: 47.0678
 ```
 
-### dft/GaNv2/ph.out  (12-09T22:49Z)
+### dft/GaNv2/ph.out  (12-09T23:50Z)
 ```
+     Atomic displacements:
      Atomic displacements:
      Atomic displacements:
      Atomic displacements:
@@ -903,8 +952,9 @@ stage=prep start Wed Dec  9 14:43:15 MST 2026 grn057 np=16 sc=4 4 4 cutoff=-3
 relaxed |a| (A): [3.97362 3.97362 3.97362] volume A^3: 44.3655
 ```
 
-### dft/Gev2/ph.out  (12-09T22:49Z)
+### dft/Gev2/ph.out  (12-09T23:50Z)
 ```
+     Atomic displacements:
      Atomic displacements:
      Atomic displacements:
      Atomic displacements:
@@ -1057,8 +1107,9 @@ stage=prep start Wed Dec  9 15:02:45 MST 2026 grn055 np=16 sc=4 4 4 cutoff=-4
 relaxed |a| (A): [4.11732 4.11732 4.11732] volume A^3: 49.3547
 ```
 
-### dft/InPv2/ph.out  (12-09T22:49Z)
+### dft/InPv2/ph.out  (12-09T23:50Z)
 ```
+     Atomic displacements:
      Atomic displacements:
      Atomic displacements:
      Atomic displacements:
@@ -1362,6 +1413,17 @@ submitted disp array 2785660;granite and final 2785661;granite
 stage=prep end Wed Dec  9 15:09:21 MST 2026
 ```
 
+### dft/Siv2/fp_fp_Siv2_d_2785660_0.out  (12-09T23:40Z)
+```
+stage=disp start Wed Dec  9 16:30:34 MST 2026 grn056 np=16 sc=4 4 4 cutoff=-3
+stage=disp end Wed Dec  9 16:40:06 MST 2026
+```
+
+### dft/Siv2/fp_fp_Siv2_d_2785660_1.out  (12-09T23:50Z)
+```
+stage=disp start Wed Dec  9 16:43:55 MST 2026 grn052 np=16 sc=4 4 4 cutoff=-3
+```
+
 ### dft/Siv2/matdyn.out  (12-09T22:09Z)
 ```
 ```
@@ -1530,7 +1592,7 @@ dT_eq 52.993 dT_lat 52.864
 
 ## GiftBTE runs active in the last 2 hours (iterations, last residual)
 ```
-conv15/g_1e-7_b12_th4ph4_fine/run.log 211 Temperature:1.31037e-06
+conv15/g_1e-7_b12_th4ph4_fine/run.log 315 Temperature:8.59262e-07
 ```
 
 ## First-principles materials
@@ -1539,7 +1601,7 @@ conv15/g_1e-7_b12_th4ph4_fine/run.log 211 Temperature:1.31037e-06
 | AlN | done | done | done | done | 92/92 | 0.2691730239E+03 |
 | AlNv2 | done | done |  |  |  |  |
 | C | done | done | done | done | 76/76 | 0.2417034176E+04 |
-| Cv2 | done | done | done | done | 0/76 |  |
+| Cv2 | done | done | done | done | 76/76 |  |
 | GaAs | done | done | done | done | 144/144 | 0.4012062874E+02 |
 | GaAsv2 | done | done |  |  |  |  |
 | GaN | done | done | done | done | 92/92 | 0.2230265626E+03 |
@@ -1551,7 +1613,7 @@ conv15/g_1e-7_b12_th4ph4_fine/run.log 211 Temperature:1.31037e-06
 | Si | done | done | done | done | 76/76 | 0.1112709799E+03 |
 | SiC | done | done | done | done | 144/144 | 0.9523331859E+02 |
 | SiCv2 | done | done |  |  |  |  |
-| Siv2 | done | done | done | done | 0/76 |  |
+| Siv2 | done | done | done | done | 17/76 |  |
 
 ## Inbox (last 15 entries)
 ```
