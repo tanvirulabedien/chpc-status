@@ -9,9 +9,9 @@
 | GaN | done | done | done | done | 92/92 | 0.2230265626E+03 |
 | GaNv2 | done | done |  |  |  |  |
 | Ge | done | done | done | done | 76/76 | 0.5217915087E+02 |
-| Gev2 | done | done | done | done | 76/76 |  |
+| Gev2 | done | done | done | done | 76/76 | 0.5227790802E+02 |
 | InP | done | done | done | done | 144/144 | 0.3919572656E+02 |
-| InPv2 | done | done | done | done | 62/164 |  |
+| InPv2 | done | done | done | done | 154/164 |  |
 | Si | done | done | done | done | 76/76 | 0.1112709799E+03 |
 | SiC | done | done | done | done | 144/144 | 0.9523331859E+02 |
 | SiCv2 | done | done | done | done | 164/164 | 0.4643071218E+03 |
