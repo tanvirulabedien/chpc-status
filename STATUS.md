@@ -1,16 +1,16 @@
-# CHPC status, 2026-12-10T12:00Z (Thu Dec 10 05:00 MST)
+# CHPC status, 2026-12-10T13:00Z (Thu Dec 10 06:00 MST)
 
 ## Queue
 ```
 CLUSTER: granite
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
    2789408      fp_GaAsv2_f  PD        0:00     6:00:00 (Dependency)
- 2789407_4      fp_GaAsv2_d   R     4:45:19    12:00:00 grn021
-   2784675         fp_GaNv2   R    13:56:27  1-00:00:00 grn034
-   2747254  s15_1e-9_b12_m1   R     7:14:12  3-00:00:00 grn062
+ 2789407_4      fp_GaAsv2_d   R     5:45:33    12:00:00 grn021
+   2784675         fp_GaNv2   R    14:56:41  1-00:00:00 grn034
+   2747254  s15_1e-9_b12_m1   R     8:14:26  3-00:00:00 grn062
 CLUSTER: notchpeak
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
-  17923298      chpc-status   R        0:05       10:00 notch308
+  17927651      chpc-status   R        0:04       10:00 notch308
 CLUSTER: kingspeak
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
 ```
@@ -103,10 +103,10 @@ mesh: 115536 cells, hot spot 4224 cells, bands 8, kappa 145.00 W/mK
   GMRES it 925 res 5.58e-12 t 5536s
 ```
 
-### conv15/swift_s15_1e-9_b12_m1_2747254.out  (12-10T11:37Z)
+### conv15/swift_s15_1e-9_b12_m1_2747254.out  (12-10T12:57Z)
 ```
 mesh: 924288 cells, hot spot 33792 cells, bands 8, kappa 145.00 W/mK
-  GMRES it 250 res 5.60e-06 t 24634s
+  GMRES it 300 res 2.99e-06 t 29438s
 ```
 
 ### dft/AlN/BTE.out  (12-09T21:44Z)
@@ -1109,7 +1109,7 @@ stage=prep start Wed Dec  9 15:03:56 MST 2026 grn034 np=16 sc=4 4 3 cutoff=-4
 relaxed |a| (A): [3.21927 3.21927 5.2442 ] volume A^3: 47.0678
 ```
 
-### dft/GaNv2/ph.out  (12-10T12:00Z)
+### dft/GaNv2/ph.out  (12-10T13:00Z)
 ```
      Atomic displacements:
      Atomic displacements:
@@ -2321,7 +2321,7 @@ dT_eq 52.993 dT_lat 52.864
 | C | done | done | done | done | 76/76 | 0.2417034176E+04 |
 | Cv2 | done | done | done | done | 76/76 | 0.2708676812E+04 |
 | GaAs | done | done | done | done | 144/144 | 0.4012062874E+02 |
-| GaAsv2 | done | done | done | done | 162/164 |  |
+| GaAsv2 | done | done | done | done | 163/164 |  |
 | GaN | done | done | done | done | 92/92 | 0.2230265626E+03 |
 | GaNv2 | done | done |  |  |  |  |
 | Ge | done | done | done | done | 76/76 | 0.5217915087E+02 |
