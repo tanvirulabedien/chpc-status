@@ -1,14 +1,14 @@
-# CHPC status, 2026-12-10T14:00Z (Thu Dec 10 07:00 MST)
+# CHPC status, 2026-12-10T15:01Z (Thu Dec 10 08:01 MST)
 
 ## Queue
 ```
 CLUSTER: granite
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
-   2784675         fp_GaNv2   R    15:57:01  1-00:00:00 grn034
-   2747254  s15_1e-9_b12_m1   R     9:14:46  3-00:00:00 grn062
+   2784675         fp_GaNv2   R    16:57:26  1-00:00:00 grn034
+   2747254  s15_1e-9_b12_m1   R    10:15:11  3-00:00:00 grn062
 CLUSTER: notchpeak
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
-  17930363      chpc-status   R        0:06       10:00 notch309
+  17931589      chpc-status   R        0:07       10:00 notch309
 CLUSTER: kingspeak
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
 ```
@@ -101,10 +101,10 @@ mesh: 115536 cells, hot spot 4224 cells, bands 8, kappa 145.00 W/mK
   GMRES it 925 res 5.58e-12 t 5536s
 ```
 
-### conv15/swift_s15_1e-9_b12_m1_2747254.out  (12-10T13:32Z)
+### conv15/swift_s15_1e-9_b12_m1_2747254.out  (12-10T14:57Z)
 ```
 mesh: 924288 cells, hot spot 33792 cells, bands 8, kappa 145.00 W/mK
-  GMRES it 325 res 2.37e-06 t 31562s
+  GMRES it 375 res 1.38e-06 t 36659s
 ```
 
 ### dft/AlN/BTE.out  (12-09T21:44Z)
@@ -1124,7 +1124,7 @@ stage=prep start Wed Dec  9 15:03:56 MST 2026 grn034 np=16 sc=4 4 3 cutoff=-4
 relaxed |a| (A): [3.21927 3.21927 5.2442 ] volume A^3: 47.0678
 ```
 
-### dft/GaNv2/ph.out  (12-10T14:00Z)
+### dft/GaNv2/ph.out  (12-10T15:00Z)
 ```
      Atomic displacements:
      Atomic displacements:
