@@ -3,7 +3,7 @@
 | AlN | done | done | done | done | 92/92 | 0.2691730239E+03 |
 | AlNv2 | done | done |  |  |  |  |
 | C | done | done | done | done | 76/76 | 0.2417034176E+04 |
-| Cv2 | done | done | done | done | 76/76 |  |
+| Cv2 | done | done | done | done | 76/76 | 0.2708676812E+04 |
 | GaAs | done | done | done | done | 144/144 | 0.4012062874E+02 |
 | GaAsv2 | done | done |  |  |  |  |
 | GaN | done | done | done | done | 92/92 | 0.2230265626E+03 |
@@ -15,4 +15,4 @@
 | Si | done | done | done | done | 76/76 | 0.1112709799E+03 |
 | SiC | done | done | done | done | 144/144 | 0.9523331859E+02 |
 | SiCv2 | done | done |  |  |  |  |
-| Siv2 | done | done | done | done | 17/76 |  |
+| Siv2 | done | done | done | done | 76/76 | 0.1392170838E+03 |
