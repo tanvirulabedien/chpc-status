@@ -1,7 +1,7 @@
 | material | relax | scf | phonons | dispersion | 3rd-order supercells | ShengBTE kappa (W/mK) |
 |---|---|---|---|---|---|---|
 | AlN | done | done | done | done | 92/92 | 0.2691730239E+03 |
-| AlNv2 | done | done | done | done | 27/112 |  |
+| AlNv2 | done | done | done | done | 112/112 | 0.3048184993E+03 |
 | C | done | done | done | done | 76/76 | 0.2417034176E+04 |
 | Cv2 | done | done | done | done | 76/76 | 0.2708676812E+04 |
 | GaAs | done | done | done | done | 144/144 | 0.4012062874E+02 |

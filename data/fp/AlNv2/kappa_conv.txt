@@ -1,0 +1,1 @@
+base ngrid=24x24x16 scalebroad=1.0 kxx=0.3078674887E+03 kzz=0.2987205200E+03
