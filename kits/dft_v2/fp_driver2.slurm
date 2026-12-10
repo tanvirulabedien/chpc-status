@@ -18,12 +18,18 @@ if [ "$ST" = prep ]; then
   $PY $K relax spec.json; ok relax.out || $MP pw.x -nk 4 -in relax.in > relax.out
   $PY $K unit spec.json relax.out
   ok scf.out || $MP pw.x -nk 4 -in unit.in > scf.out
+  # an interrupted DFPT run (time limit, preemption) resumes where it stopped instead of starting over;
+  # the unfinished log is kept (it may hold the dielectric tensor and Born charges)
+  if [ -f ph.out ] && ! ok ph.out && [ -d tmp/_ph0 ]; then
+    mv ph.out ph.out.part$(date +%s); sed -i 's/&inputph/\&inputph\n recover=.true.,/' ph.in
+    echo "resuming ph.x with recover=.true."
+  fi
   ok ph.out || $MP ph.x -nk 4 -in ph.in > ph.out
   [ -s espresso.ifc2 ] || q2r.x < q2r.in > q2r.out
   # polar crystals: dielectric tensor + Born charges into the ShengBTE input (long-range dipole term)
-  [ "$POL" = 1 ] && $PY $K born spec.json ph.out
+  [ "$POL" = 1 ] && { cat $(ls ph.out.part* 2>/dev/null) ph.out > ph_all.out; $PY $K born spec.json ph_all.out; }
   [ -s disp.freq.gp ] || matdyn.x < matdyn.in > matdyn.out
-  echo "harmonic done $(date)"; grep -A4 'Dielectric constant in cartesian' ph.out | head -5 || true
+  echo "harmonic done $(date)"; grep -h -A4 'Dielectric constant in cartesian' ph.out* | head -5 || true
   module load thirdorder/2020-11-17-6050beb_py38
   [ -n "$(ls DISP.sc.in.* 2>/dev/null)" ] || thirdorder_espresso.py unit.in sow $SA $CUT sc.in > sow.out
   N=$(ls DISP.sc.in.* | grep -vc out); echo "displacements: $N, array chunks: $NCH"
