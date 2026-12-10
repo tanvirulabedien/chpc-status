@@ -1,34 +1,35 @@
-# CHPC status, 2026-12-10T02:54Z (Wed Dec 09 19:54 MST)
+# CHPC status, 2026-12-10T03:55Z (Wed Dec 09 20:55 MST)
 
 ## Queue
 ```
 CLUSTER: granite
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
    2787271       fp_InPv2_f  PD        0:00     6:00:00 (Dependency)
-   2787175       fp_SiCv2_f  PD        0:00     6:00:00 (Dependency)
-   2787019        fp_Gev2_f  PD        0:00     6:00:00 (Dependency)
-2787174_[3       fp_SiCv2_d  PD        0:00    12:00:00 (Resources)
-2787270_[1       fp_InPv2_d  PD        0:00    12:00:00 (Resources)
- 2787174_0       fp_SiCv2_d   R        2:19    12:00:00 grn056
-2787018_11        fp_Gev2_d   R        3:41    12:00:00 grn055
-2787018_10        fp_Gev2_d   R       30:21    12:00:00 grn052
- 2787018_9        fp_Gev2_d   R       39:43    12:00:00 grn057
- 2787018_8        fp_Gev2_d   R       42:20    12:00:00 grn057
- 2787270_0       fp_InPv2_d   R        0:20    12:00:00 grn053
- 2787174_2       fp_SiCv2_d   R        0:20    12:00:00 grn053
- 2787174_1       fp_SiCv2_d   R        1:58    12:00:00 grn056
- 2787018_6        fp_Gev2_d   R     1:14:09    12:00:00 grn062
- 2787018_5        fp_Gev2_d   R     1:34:54    12:00:00 grn063
- 2787018_2        fp_Gev2_d   R     1:39:25    12:00:00 grn033
- 2787018_3        fp_Gev2_d   R     1:39:25    12:00:00 grn033
-   2784677         fp_AlNv2   R     4:44:41  1-00:00:00 grn052
-   2784671        fp_GaAsv2   R     2:12:21  1-00:00:00 grn052
-   2784675         fp_GaNv2   R     4:50:24  1-00:00:00 grn034
-   2747252 g15_1e-7_b12_44_   R     6:13:49  2-00:00:00 grn059
-   2747254  s15_1e-9_b12_m1   R     1:59:52  3-00:00:00 grn063
+   2787019        fp_Gev2_f   R        1:30     6:00:00 grn055
+ 2787270_0       fp_InPv2_d   R     1:01:45    12:00:00 grn053
+ 2787270_1       fp_InPv2_d   R       10:31    12:00:00 grn056
+ 2787270_6       fp_InPv2_d   R       12:57    12:00:00 grn033
+ 2787270_5       fp_InPv2_d   R       15:18    12:00:00 grn033
+ 2787270_7       fp_InPv2_d   R       37:44    12:00:00 grn063
+ 2787270_8       fp_InPv2_d   R       37:44    12:00:00 grn058
+   2784677         fp_AlNv2   R     5:46:06  1-00:00:00 grn052
+ 2787270_4       fp_InPv2_d   R       21:53    12:00:00 grn021
+ 2787270_3       fp_InPv2_d   R       28:10    12:00:00 grn062
+ 2787270_2       fp_InPv2_d   R       28:19    12:00:00 grn060
+2787270_13       fp_InPv2_d   R       35:32    12:00:00 grn060
+2787270_14       fp_InPv2_d   R       35:32    12:00:00 grn060
+2787270_15       fp_InPv2_d   R       35:32    12:00:00 grn060
+2787270_11       fp_InPv2_d   R       36:20    12:00:00 grn053
+2787270_12       fp_InPv2_d   R       36:20    12:00:00 grn057
+2787270_10       fp_InPv2_d   R       37:36    12:00:00 grn057
+ 2787270_9       fp_InPv2_d   R       37:44    12:00:00 grn058
+   2784671        fp_GaAsv2   R     3:13:46  1-00:00:00 grn052
+   2784675         fp_GaNv2   R     5:51:49  1-00:00:00 grn034
+   2747252 g15_1e-7_b12_44_   R     7:15:14  2-00:00:00 grn059
+   2747254  s15_1e-9_b12_m1   R     3:01:17  3-00:00:00 grn063
 CLUSTER: notchpeak
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
-  17896333      chpc-status   R        0:09       10:00 notch309
+  17897794      chpc-status   R        0:06       10:00 notch309
 CLUSTER: kingspeak
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
 ```
@@ -119,10 +120,10 @@ mesh: 115536 cells, hot spot 4224 cells, bands 8, kappa 145.00 W/mK
   GMRES it 925 res 5.58e-12 t 5536s
 ```
 
-### conv15/swift_s15_1e-9_b12_m1_2747254.out  (12-10T02:41Z)
+### conv15/swift_s15_1e-9_b12_m1_2747254.out  (12-10T03:37Z)
 ```
 mesh: 924288 cells, hot spot 33792 cells, bands 8, kappa 145.00 W/mK
-  GMRES it 100 res 5.63e-05 t 6384s
+  GMRES it 150 res 2.04e-05 t 9752s
 ```
 
 ### dft/AlN/BTE.out  (12-09T21:44Z)
@@ -276,7 +277,7 @@ stage=prep start Wed Dec  9 15:09:39 MST 2026 grn052 np=16 sc=4 4 3 cutoff=-4
 relaxed |a| (A): [3.08206 3.08206 4.93331] volume A^3: 40.5836
 ```
 
-### dft/AlNv2/ph.out  (12-10T02:54Z)
+### dft/AlNv2/ph.out  (12-10T03:55Z)
 ```
      Atomic displacements:
      Atomic displacements:
@@ -659,7 +660,7 @@ stage=prep start Wed Dec  9 17:42:05 MST 2026 grn052 np=16 sc=4 4 4 cutoff=-4
 relaxed |a| (A): [3.96053 3.96053 3.96053] volume A^3: 43.9283
 ```
 
-### dft/GaAsv2/ph.out  (12-10T02:54Z)
+### dft/GaAsv2/ph.out  (12-10T03:55Z)
 ```
      Atomic displacements:
      Atomic displacements:
@@ -838,7 +839,7 @@ stage=prep start Wed Dec  9 15:03:56 MST 2026 grn034 np=16 sc=4 4 3 cutoff=-4
 relaxed |a| (A): [3.21927 3.21927 5.2442 ] volume A^3: 47.0678
 ```
 
-### dft/GaNv2/ph.out  (12-10T02:54Z)
+### dft/GaNv2/ph.out  (12-10T03:55Z)
 ```
      Atomic displacements:
      Atomic displacements:
@@ -980,6 +981,11 @@ stage=final end Tue Dec  8 20:09:09 MST 2026
 ```
 ```
 
+### dft/Gev2/BTE.out  (12-10T03:55Z)
+```
+Binary file /scratch/general/vast/u1477311/giftbte_repro/dft/Gev2/BTE.out matches
+```
+
 ### dft/Gev2/fp_fp_Gev2_2784668_4294967294.out  (12-10T00:57Z)
 ```
 stage=prep start Wed Dec  9 14:43:15 MST 2026 grn057 np=16 sc=4 4 4 cutoff=-3
@@ -996,14 +1002,16 @@ stage=disp start Wed Dec  9 17:57:44 MST 2026 grn057 np=16 sc=4 4 4 cutoff=-3
 stage=disp end Wed Dec  9 19:13:13 MST 2026
 ```
 
-### dft/Gev2/fp_fp_Gev2_d_2787018_10.out  (12-10T02:46Z)
+### dft/Gev2/fp_fp_Gev2_d_2787018_10.out  (12-10T03:27Z)
 ```
 stage=disp start Wed Dec  9 19:24:19 MST 2026 grn052 np=16 sc=4 4 4 cutoff=-3
+stage=disp end Wed Dec  9 20:27:46 MST 2026
 ```
 
-### dft/Gev2/fp_fp_Gev2_d_2787018_11.out  (12-10T02:51Z)
+### dft/Gev2/fp_fp_Gev2_d_2787018_11.out  (12-10T03:53Z)
 ```
 stage=disp start Wed Dec  9 19:51:00 MST 2026 grn055 np=16 sc=4 4 4 cutoff=-3
+stage=disp end Wed Dec  9 20:53:57 MST 2026
 ```
 
 ### dft/Gev2/fp_fp_Gev2_d_2787018_1.out  (12-10T02:11Z)
@@ -1012,14 +1020,16 @@ stage=disp start Wed Dec  9 17:57:56 MST 2026 grn057 np=16 sc=4 4 4 cutoff=-3
 stage=disp end Wed Dec  9 19:11:35 MST 2026
 ```
 
-### dft/Gev2/fp_fp_Gev2_d_2787018_2.out  (12-10T02:37Z)
+### dft/Gev2/fp_fp_Gev2_d_2787018_2.out  (12-10T03:40Z)
 ```
 stage=disp start Wed Dec  9 18:14:57 MST 2026 grn033 np=16 sc=4 4 4 cutoff=-3
+stage=disp end Wed Dec  9 20:40:08 MST 2026
 ```
 
-### dft/Gev2/fp_fp_Gev2_d_2787018_3.out  (12-10T02:39Z)
+### dft/Gev2/fp_fp_Gev2_d_2787018_3.out  (12-10T03:42Z)
 ```
 stage=disp start Wed Dec  9 18:14:57 MST 2026 grn033 np=16 sc=4 4 4 cutoff=-3
+stage=disp end Wed Dec  9 20:42:30 MST 2026
 ```
 
 ### dft/Gev2/fp_fp_Gev2_d_2787018_4.out  (12-10T02:23Z)
@@ -1028,14 +1038,16 @@ stage=disp start Wed Dec  9 18:18:06 MST 2026 grn052 np=16 sc=4 4 4 cutoff=-3
 stage=disp end Wed Dec  9 19:23:32 MST 2026
 ```
 
-### dft/Gev2/fp_fp_Gev2_d_2787018_5.out  (12-10T02:37Z)
+### dft/Gev2/fp_fp_Gev2_d_2787018_5.out  (12-10T03:17Z)
 ```
 stage=disp start Wed Dec  9 18:19:21 MST 2026 grn063 np=16 sc=4 4 4 cutoff=-3
+stage=disp end Wed Dec  9 20:17:40 MST 2026
 ```
 
-### dft/Gev2/fp_fp_Gev2_d_2787018_6.out  (12-10T02:48Z)
+### dft/Gev2/fp_fp_Gev2_d_2787018_6.out  (12-10T03:22Z)
 ```
 stage=disp start Wed Dec  9 18:40:33 MST 2026 grn062 np=16 sc=4 4 4 cutoff=-3
+stage=disp end Wed Dec  9 20:22:18 MST 2026
 ```
 
 ### dft/Gev2/fp_fp_Gev2_d_2787018_7.out  (12-10T02:50Z)
@@ -1044,14 +1056,21 @@ stage=disp start Wed Dec  9 18:44:54 MST 2026 grn055 np=16 sc=4 4 4 cutoff=-3
 stage=disp end Wed Dec  9 19:50:20 MST 2026
 ```
 
-### dft/Gev2/fp_fp_Gev2_d_2787018_8.out  (12-10T02:45Z)
+### dft/Gev2/fp_fp_Gev2_d_2787018_8.out  (12-10T03:17Z)
 ```
 stage=disp start Wed Dec  9 19:12:17 MST 2026 grn057 np=16 sc=4 4 4 cutoff=-3
+stage=disp end Wed Dec  9 20:17:49 MST 2026
 ```
 
-### dft/Gev2/fp_fp_Gev2_d_2787018_9.out  (12-10T02:47Z)
+### dft/Gev2/fp_fp_Gev2_d_2787018_9.out  (12-10T03:19Z)
 ```
 stage=disp start Wed Dec  9 19:14:49 MST 2026 grn057 np=16 sc=4 4 4 cutoff=-3
+stage=disp end Wed Dec  9 20:19:05 MST 2026
+```
+
+### dft/Gev2/fp_fp_Gev2_f_2787019_4294967294.out  (12-10T03:54Z)
+```
+stage=final start Wed Dec  9 20:54:29 MST 2026 grn055 np=16 sc=4 4 4 cutoff=-3
 ```
 
 ### dft/Gev2/matdyn.out  (12-10T00:57Z)
@@ -1071,6 +1090,10 @@ stage=disp start Wed Dec  9 19:14:49 MST 2026 grn057 np=16 sc=4 4 4 cutoff=-3
 ```
 
 ### dft/Gev2/q2r.out  (12-10T00:57Z)
+```
+```
+
+### dft/Gev2/reap.out  (12-10T03:54Z)
 ```
 ```
 
@@ -1225,9 +1248,84 @@ submitted disp array 2787270;granite and final 2787271;granite
 stage=prep end Wed Dec  9 18:44:16 MST 2026
 ```
 
-### dft/InPv2/fp_fp_InPv2_d_2787270_0.out  (12-10T02:54Z)
+### dft/InPv2/fp_fp_InPv2_d_2787270_0.out  (12-10T03:53Z)
 ```
 stage=disp start Wed Dec  9 19:54:13 MST 2026 grn053 np=16 sc=4 4 4 cutoff=-4
+```
+
+### dft/InPv2/fp_fp_InPv2_d_2787270_10.out  (12-10T03:49Z)
+```
+stage=disp start Wed Dec  9 20:18:29 MST 2026 grn057 np=16 sc=4 4 4 cutoff=-4
+```
+
+### dft/InPv2/fp_fp_InPv2_d_2787270_11.out  (12-10T03:49Z)
+```
+stage=disp start Wed Dec  9 20:19:41 MST 2026 grn053 np=16 sc=4 4 4 cutoff=-4
+```
+
+### dft/InPv2/fp_fp_InPv2_d_2787270_12.out  (12-10T03:51Z)
+```
+stage=disp start Wed Dec  9 20:19:48 MST 2026 grn057 np=16 sc=4 4 4 cutoff=-4
+```
+
+### dft/InPv2/fp_fp_InPv2_d_2787270_13.out  (12-10T03:49Z)
+```
+stage=disp start Wed Dec  9 20:20:30 MST 2026 grn060 np=16 sc=4 4 4 cutoff=-4
+```
+
+### dft/InPv2/fp_fp_InPv2_d_2787270_14.out  (12-10T03:49Z)
+```
+stage=disp start Wed Dec  9 20:20:30 MST 2026 grn060 np=16 sc=4 4 4 cutoff=-4
+```
+
+### dft/InPv2/fp_fp_InPv2_d_2787270_15.out  (12-10T03:50Z)
+```
+stage=disp start Wed Dec  9 20:20:30 MST 2026 grn060 np=16 sc=4 4 4 cutoff=-4
+```
+
+### dft/InPv2/fp_fp_InPv2_d_2787270_1.out  (12-10T03:51Z)
+```
+stage=disp start Wed Dec  9 20:45:25 MST 2026 grn056 np=16 sc=4 4 4 cutoff=-4
+```
+
+### dft/InPv2/fp_fp_InPv2_d_2787270_2.out  (12-10T03:50Z)
+```
+stage=disp start Wed Dec  9 20:27:35 MST 2026 grn060 np=16 sc=4 4 4 cutoff=-4
+```
+
+### dft/InPv2/fp_fp_InPv2_d_2787270_3.out  (12-10T03:48Z)
+```
+stage=disp start Wed Dec  9 20:28:07 MST 2026 grn062 np=16 sc=4 4 4 cutoff=-4
+```
+
+### dft/InPv2/fp_fp_InPv2_d_2787270_4.out  (12-10T03:52Z)
+```
+stage=disp start Wed Dec  9 20:34:13 MST 2026 grn021 np=16 sc=4 4 4 cutoff=-4
+```
+
+### dft/InPv2/fp_fp_InPv2_d_2787270_5.out  (12-10T03:51Z)
+```
+stage=disp start Wed Dec  9 20:40:24 MST 2026 grn033 np=16 sc=4 4 4 cutoff=-4
+```
+
+### dft/InPv2/fp_fp_InPv2_d_2787270_6.out  (12-10T03:54Z)
+```
+stage=disp start Wed Dec  9 20:42:47 MST 2026 grn033 np=16 sc=4 4 4 cutoff=-4
+```
+
+### dft/InPv2/fp_fp_InPv2_d_2787270_7.out  (12-10T03:51Z)
+```
+stage=disp start Wed Dec  9 20:18:15 MST 2026 grn063 np=16 sc=4 4 4 cutoff=-4
+```
+
+### dft/InPv2/fp_fp_InPv2_d_2787270_8.out  (12-10T03:47Z)
+```
+stage=disp start Wed Dec  9 20:18:24 MST 2026 grn058 np=16 sc=4 4 4 cutoff=-4
+```
+
+### dft/InPv2/fp_fp_InPv2_d_2787270_9.out  (12-10T03:47Z)
+```
+stage=disp start Wed Dec  9 20:18:24 MST 2026 grn058 np=16 sc=4 4 4 cutoff=-4
 ```
 
 ### dft/InPv2/matdyn.out  (12-10T01:43Z)
@@ -1396,6 +1494,11 @@ stage=final end Tue Dec  8 17:29:48 MST 2026
 ```
 ```
 
+### dft/SiCv2/BTE.out  (12-10T03:38Z)
+```
+Binary file /scratch/general/vast/u1477311/giftbte_repro/dft/SiCv2/BTE.out matches
+```
+
 ### dft/SiCv2/fp_fp_SiCv2_2784673_4294967294.out  (12-10T01:19Z)
 ```
 stage=prep start Wed Dec  9 17:41:54 MST 2026 grn063 np=16 sc=4 4 4 cutoff=-4
@@ -1406,19 +1509,107 @@ submitted disp array 2787174;granite and final 2787175;granite
 stage=prep end Wed Dec  9 18:19:09 MST 2026
 ```
 
-### dft/SiCv2/fp_fp_SiCv2_d_2787174_0.out  (12-10T02:53Z)
+### dft/SiCv2/fp_fp_SiCv2_d_2787174_0.out  (12-10T03:04Z)
 ```
 stage=disp start Wed Dec  9 19:52:05 MST 2026 grn056 np=16 sc=4 4 4 cutoff=-4
+stage=disp end Wed Dec  9 20:04:45 MST 2026
 ```
 
-### dft/SiCv2/fp_fp_SiCv2_d_2787174_1.out  (12-10T02:54Z)
+### dft/SiCv2/fp_fp_SiCv2_d_2787174_10.out  (12-10T03:20Z)
+```
+stage=disp start Wed Dec  9 20:08:32 MST 2026 grn054 np=16 sc=4 4 4 cutoff=-4
+stage=disp end Wed Dec  9 20:20:03 MST 2026
+```
+
+### dft/SiCv2/fp_fp_SiCv2_d_2787174_11.out  (12-10T03:24Z)
+```
+stage=disp start Wed Dec  9 20:12:49 MST 2026 grn056 np=16 sc=4 4 4 cutoff=-4
+stage=disp end Wed Dec  9 20:24:31 MST 2026
+```
+
+### dft/SiCv2/fp_fp_SiCv2_d_2787174_12.out  (12-10T03:24Z)
+```
+stage=disp start Wed Dec  9 20:12:49 MST 2026 grn056 np=16 sc=4 4 4 cutoff=-4
+stage=disp end Wed Dec  9 20:24:42 MST 2026
+```
+
+### dft/SiCv2/fp_fp_SiCv2_d_2787174_13.out  (12-10T03:32Z)
+```
+stage=disp start Wed Dec  9 20:16:33 MST 2026 grn021 np=16 sc=4 4 4 cutoff=-4
+stage=disp end Wed Dec  9 20:32:12 MST 2026
+```
+
+### dft/SiCv2/fp_fp_SiCv2_d_2787174_14.out  (12-10T03:30Z)
+```
+stage=disp start Wed Dec  9 20:18:24 MST 2026 grn058 np=16 sc=4 4 4 cutoff=-4
+stage=disp end Wed Dec  9 20:30:48 MST 2026
+```
+
+### dft/SiCv2/fp_fp_SiCv2_d_2787174_15.out  (12-10T03:30Z)
+```
+stage=disp start Wed Dec  9 20:18:24 MST 2026 grn058 np=16 sc=4 4 4 cutoff=-4
+stage=disp end Wed Dec  9 20:30:48 MST 2026
+```
+
+### dft/SiCv2/fp_fp_SiCv2_d_2787174_1.out  (12-10T03:05Z)
 ```
 stage=disp start Wed Dec  9 19:52:22 MST 2026 grn056 np=16 sc=4 4 4 cutoff=-4
+stage=disp end Wed Dec  9 20:05:10 MST 2026
 ```
 
-### dft/SiCv2/fp_fp_SiCv2_d_2787174_2.out  (12-10T02:54Z)
+### dft/SiCv2/fp_fp_SiCv2_d_2787174_2.out  (12-10T03:07Z)
 ```
 stage=disp start Wed Dec  9 19:54:13 MST 2026 grn053 np=16 sc=4 4 4 cutoff=-4
+stage=disp end Wed Dec  9 20:07:04 MST 2026
+```
+
+### dft/SiCv2/fp_fp_SiCv2_d_2787174_3.out  (12-10T03:07Z)
+```
+stage=disp start Wed Dec  9 19:55:36 MST 2026 grn054 np=16 sc=4 4 4 cutoff=-4
+stage=disp end Wed Dec  9 20:07:56 MST 2026
+```
+
+### dft/SiCv2/fp_fp_SiCv2_d_2787174_4.out  (12-10T03:11Z)
+```
+stage=disp start Wed Dec  9 19:59:13 MST 2026 grn058 np=16 sc=4 4 4 cutoff=-4
+stage=disp end Wed Dec  9 20:11:22 MST 2026
+```
+
+### dft/SiCv2/fp_fp_SiCv2_d_2787174_5.out  (12-10T03:11Z)
+```
+stage=disp start Wed Dec  9 19:59:13 MST 2026 grn058 np=16 sc=4 4 4 cutoff=-4
+stage=disp end Wed Dec  9 20:11:35 MST 2026
+```
+
+### dft/SiCv2/fp_fp_SiCv2_d_2787174_6.out  (12-10T03:11Z)
+```
+stage=disp start Wed Dec  9 19:59:13 MST 2026 grn058 np=16 sc=4 4 4 cutoff=-4
+stage=disp end Wed Dec  9 20:11:35 MST 2026
+```
+
+### dft/SiCv2/fp_fp_SiCv2_d_2787174_7.out  (12-10T03:11Z)
+```
+stage=disp start Wed Dec  9 19:59:13 MST 2026 grn058 np=16 sc=4 4 4 cutoff=-4
+stage=disp end Wed Dec  9 20:11:22 MST 2026
+```
+
+### dft/SiCv2/fp_fp_SiCv2_d_2787174_8.out  (12-10T03:35Z)
+```
+stage=disp start Wed Dec  9 20:33:56 MST 2026 grn052 np=16 sc=4 4 4 cutoff=-4
+stage=disp end Wed Dec  9 20:35:14 MST 2026
+```
+
+### dft/SiCv2/fp_fp_SiCv2_d_2787174_9.out  (12-10T03:19Z)
+```
+stage=disp start Wed Dec  9 20:07:30 MST 2026 grn053 np=16 sc=4 4 4 cutoff=-4
+stage=disp end Wed Dec  9 20:19:03 MST 2026
+```
+
+### dft/SiCv2/fp_fp_SiCv2_f_2787175_4294967294.out  (12-10T03:53Z)
+```
+stage=final start Wed Dec  9 20:35:39 MST 2026 grn052 np=16 sc=4 4 4 cutoff=-4
+kappa tensor (W/mK), RTA then converged:
+stage=final end Wed Dec  9 20:53:50 MST 2026
 ```
 
 ### dft/SiCv2/matdyn.out  (12-10T01:19Z)
@@ -1438,6 +1629,10 @@ stage=disp start Wed Dec  9 19:54:13 MST 2026 grn053 np=16 sc=4 4 4 cutoff=-4
 ```
 
 ### dft/SiCv2/q2r.out  (12-10T01:19Z)
+```
+```
+
+### dft/SiCv2/reap.out  (12-10T03:35Z)
 ```
 ```
 
@@ -1812,7 +2007,7 @@ dT_eq 52.993 dT_lat 52.864
 
 ## GiftBTE runs active in the last 2 hours (iterations, last residual)
 ```
-conv15/g_1e-7_b12_th4ph4_fine/run.log 625 Temperature:2.23633e-07
+conv15/g_1e-7_b12_th4ph4_fine/run.log 726 Temperature:1.42123e-07
 ```
 
 ## First-principles materials
@@ -1827,12 +2022,12 @@ conv15/g_1e-7_b12_th4ph4_fine/run.log 625 Temperature:2.23633e-07
 | GaN | done | done | done | done | 92/92 | 0.2230265626E+03 |
 | GaNv2 | done | done |  |  |  |  |
 | Ge | done | done | done | done | 76/76 | 0.5217915087E+02 |
-| Gev2 | done | done | done | done | 50/76 |  |
+| Gev2 | done | done | done | done | 76/76 |  |
 | InP | done | done | done | done | 144/144 | 0.3919572656E+02 |
-| InPv2 | done | done | done | done | 0/164 |  |
+| InPv2 | done | done | done | done | 62/164 |  |
 | Si | done | done | done | done | 76/76 | 0.1112709799E+03 |
 | SiC | done | done | done | done | 144/144 | 0.9523331859E+02 |
-| SiCv2 | done | done | done | done | 4/164 |  |
+| SiCv2 | done | done | done | done | 164/164 | 0.4643071218E+03 |
 | Siv2 | done | done | done | done | 76/76 | 0.1392170838E+03 |
 
 ## Inbox (last 15 entries)
