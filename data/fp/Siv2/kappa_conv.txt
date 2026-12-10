@@ -1,2 +1,3 @@
 base ngrid=24x24x24 scalebroad=1.0 kxx=0.1392170838E+03 kzz=0.1392170838E+03
 qdense ngrid=32x32x32 scalebroad=1.0 kxx=0.1440336140E+03 kzz=0.1440336140E+03
+smear05 ngrid=32x32x32 scalebroad=0.5 kxx=0.1452060952E+03 kzz=0.1452060952E+03
