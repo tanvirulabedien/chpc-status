@@ -1,16 +1,14 @@
-# CHPC status, 2026-12-10T13:00Z (Thu Dec 10 06:00 MST)
+# CHPC status, 2026-12-10T14:00Z (Thu Dec 10 07:00 MST)
 
 ## Queue
 ```
 CLUSTER: granite
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
-   2789408      fp_GaAsv2_f  PD        0:00     6:00:00 (Dependency)
- 2789407_4      fp_GaAsv2_d   R     5:45:33    12:00:00 grn021
-   2784675         fp_GaNv2   R    14:56:41  1-00:00:00 grn034
-   2747254  s15_1e-9_b12_m1   R     8:14:26  3-00:00:00 grn062
+   2784675         fp_GaNv2   R    15:57:01  1-00:00:00 grn034
+   2747254  s15_1e-9_b12_m1   R     9:14:46  3-00:00:00 grn062
 CLUSTER: notchpeak
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
-  17927651      chpc-status   R        0:04       10:00 notch308
+  17930363      chpc-status   R        0:06       10:00 notch309
 CLUSTER: kingspeak
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
 ```
@@ -103,10 +101,10 @@ mesh: 115536 cells, hot spot 4224 cells, bands 8, kappa 145.00 W/mK
   GMRES it 925 res 5.58e-12 t 5536s
 ```
 
-### conv15/swift_s15_1e-9_b12_m1_2747254.out  (12-10T12:57Z)
+### conv15/swift_s15_1e-9_b12_m1_2747254.out  (12-10T13:32Z)
 ```
 mesh: 924288 cells, hot spot 33792 cells, bands 8, kappa 145.00 W/mK
-  GMRES it 300 res 2.99e-06 t 29438s
+  GMRES it 325 res 2.37e-06 t 31562s
 ```
 
 ### dft/AlN/BTE.out  (12-09T21:44Z)
@@ -813,6 +811,11 @@ stage=final end Wed Dec  9 14:39:21 MST 2026
 ```
 ```
 
+### dft/GaAsv2/BTE.out  (12-10T13:10Z)
+```
+Binary file /scratch/general/vast/u1477311/giftbte_repro/dft/GaAsv2/BTE.out matches
+```
+
 ### dft/GaAsv2/fp_fp_GaAsv2_2784671_4294967294.out  (12-10T07:14Z)
 ```
 stage=prep start Wed Dec  9 17:42:05 MST 2026 grn052 np=16 sc=4 4 4 cutoff=-4
@@ -883,9 +886,10 @@ stage=disp start Thu Dec 10 00:15:24 MST 2026 grn055 np=16 sc=4 4 4 cutoff=-4
 stage=disp end Thu Dec 10 01:50:40 MST 2026
 ```
 
-### dft/GaAsv2/fp_fp_GaAsv2_d_2789407_4.out  (12-10T11:18Z)
+### dft/GaAsv2/fp_fp_GaAsv2_d_2789407_4.out  (12-10T13:04Z)
 ```
 stage=disp start Thu Dec 10 00:15:31 MST 2026 grn021 np=16 sc=4 4 4 cutoff=-4
+stage=disp end Thu Dec 10 06:04:00 MST 2026
 ```
 
 ### dft/GaAsv2/fp_fp_GaAsv2_d_2789407_5.out  (12-10T10:18Z)
@@ -918,6 +922,13 @@ stage=disp start Thu Dec 10 01:04:53 MST 2026 grn034 np=16 sc=4 4 4 cutoff=-4
 stage=disp end Thu Dec 10 04:00:13 MST 2026
 ```
 
+### dft/GaAsv2/fp_fp_GaAsv2_f_2789408_4294967294.out  (12-10T13:28Z)
+```
+stage=final start Thu Dec 10 06:04:14 MST 2026 grn021 np=16 sc=4 4 4 cutoff=-4
+kappa tensor (W/mK), RTA then converged:
+stage=final end Thu Dec 10 06:28:01 MST 2026
+```
+
 ### dft/GaAsv2/matdyn.out  (12-10T07:13Z)
 ```
 ```
@@ -935,6 +946,10 @@ stage=disp end Thu Dec 10 04:00:13 MST 2026
 ```
 
 ### dft/GaAsv2/q2r.out  (12-10T07:13Z)
+```
+```
+
+### dft/GaAsv2/reap.out  (12-10T13:04Z)
 ```
 ```
 
@@ -1109,7 +1124,7 @@ stage=prep start Wed Dec  9 15:03:56 MST 2026 grn034 np=16 sc=4 4 3 cutoff=-4
 relaxed |a| (A): [3.21927 3.21927 5.2442 ] volume A^3: 47.0678
 ```
 
-### dft/GaNv2/ph.out  (12-10T13:00Z)
+### dft/GaNv2/ph.out  (12-10T14:00Z)
 ```
      Atomic displacements:
      Atomic displacements:
@@ -2321,7 +2336,7 @@ dT_eq 52.993 dT_lat 52.864
 | C | done | done | done | done | 76/76 | 0.2417034176E+04 |
 | Cv2 | done | done | done | done | 76/76 | 0.2708676812E+04 |
 | GaAs | done | done | done | done | 144/144 | 0.4012062874E+02 |
-| GaAsv2 | done | done | done | done | 163/164 |  |
+| GaAsv2 | done | done | done | done | 164/164 | 0.4426278530E+02 |
 | GaN | done | done | done | done | 92/92 | 0.2230265626E+03 |
 | GaNv2 | done | done |  |  |  |  |
 | Ge | done | done | done | done | 76/76 | 0.5217915087E+02 |
