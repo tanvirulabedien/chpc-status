@@ -1,17 +1,25 @@
-# CHPC status, 2026-12-10T06:57Z (Wed Dec 09 23:57 MST)
+# CHPC status, 2026-12-10T07:57Z (Thu Dec 10 00:57 MST)
 
 ## Queue
 ```
 CLUSTER: granite
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
-   2788920       fp_AlNv2_f   R       25:01     6:00:00 grn033
-   2784671        fp_GaAsv2   R     6:15:19  1-00:00:00 grn052
-   2784675         fp_GaNv2   R     8:53:22  1-00:00:00 grn034
-   2747252 g15_1e-7_b12_44_   R    10:16:47  2-00:00:00 grn059
-   2747254  s15_1e-9_b12_m1   R     2:11:07  3-00:00:00 grn062
+   2789408      fp_GaAsv2_f  PD        0:00     6:00:00 (Dependency)
+2789407_[8      fp_GaAsv2_d  PD        0:00    12:00:00 (Resources)
+ 2789407_7      fp_GaAsv2_d   R        7:54    12:00:00 grn057
+ 2789407_6      fp_GaAsv2_d   R       10:36    12:00:00 grn057
+ 2789407_5      fp_GaAsv2_d   R       15:50    12:00:00 grn033
+ 2789407_4      fp_GaAsv2_d   R       42:50    12:00:00 grn021
+ 2789407_3      fp_GaAsv2_d   R       42:58    12:00:00 grn055
+ 2789407_2      fp_GaAsv2_d   R       43:08    12:00:00 grn062
+ 2789407_1      fp_GaAsv2_d   R       43:20    12:00:00 grn033
+ 2789407_0      fp_GaAsv2_d   R       43:29    12:00:00 grn052
+   2784675         fp_GaNv2   R     9:53:58  1-00:00:00 grn034
+   2747252 g15_1e-7_b12_44_   R    11:17:23  2-00:00:00 grn059
+   2747254  s15_1e-9_b12_m1   R     3:11:43  3-00:00:00 grn062
 CLUSTER: notchpeak
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
-  17901899      chpc-status   R        0:05       10:00 notch309
+  17904500      chpc-status   R        0:05       10:00 notch309
 CLUSTER: kingspeak
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
 ```
@@ -102,10 +110,10 @@ mesh: 115536 cells, hot spot 4224 cells, bands 8, kappa 145.00 W/mK
   GMRES it 925 res 5.58e-12 t 5536s
 ```
 
-### conv15/swift_s15_1e-9_b12_m1_2747254.out  (12-10T06:46Z)
+### conv15/swift_s15_1e-9_b12_m1_2747254.out  (12-10T07:21Z)
 ```
 mesh: 924288 cells, hot spot 33792 cells, bands 8, kappa 145.00 W/mK
-  GMRES it 75 res 1.27e-04 t 7171s
+  GMRES it 100 res 5.63e-05 t 9316s
 ```
 
 ### dft/AlN/BTE.out  (12-09T21:44Z)
@@ -412,10 +420,11 @@ stage=disp start Wed Dec  9 22:50:05 MST 2026 grn054 np=16 sc=4 4 3 cutoff=-4
 stage=disp end Wed Dec  9 23:05:59 MST 2026
 ```
 
-### dft/AlNv2/fp_fp_AlNv2_f_2788920_4294967294.out  (12-10T06:39Z)
+### dft/AlNv2/fp_fp_AlNv2_f_2788920_4294967294.out  (12-10T07:41Z)
 ```
 stage=final start Wed Dec  9 23:32:12 MST 2026 grn033 np=16 sc=4 4 3 cutoff=-4
 kappa tensor (W/mK), RTA then converged:
+stage=final end Thu Dec 10 00:41:46 MST 2026
 ```
 
 ### dft/AlNv2/matdyn.out  (12-10T05:36Z)
@@ -811,13 +820,61 @@ stage=final end Wed Dec  9 14:39:21 MST 2026
 ```
 ```
 
-### dft/GaAsv2/fp_fp_GaAsv2_2784671_4294967294.out  (12-10T00:42Z)
+### dft/GaAsv2/fp_fp_GaAsv2_2784671_4294967294.out  (12-10T07:14Z)
 ```
 stage=prep start Wed Dec  9 17:42:05 MST 2026 grn052 np=16 sc=4 4 4 cutoff=-4
 relaxed |a| (A): [3.96053 3.96053 3.96053] volume A^3: 43.9283
+harmonic done Thu Dec 10 00:13:46 MST 2026
+displacements: 164, array chunks: 16
+submitted disp array 2789407;granite and final 2789408;granite
+stage=prep end Thu Dec 10 00:14:06 MST 2026
 ```
 
-### dft/GaAsv2/ph.out  (12-10T06:57Z)
+### dft/GaAsv2/fp_fp_GaAsv2_d_2789407_0.out  (12-10T07:47Z)
+```
+stage=disp start Thu Dec 10 00:14:33 MST 2026 grn052 np=16 sc=4 4 4 cutoff=-4
+```
+
+### dft/GaAsv2/fp_fp_GaAsv2_d_2789407_1.out  (12-10T07:14Z)
+```
+stage=disp start Thu Dec 10 00:14:44 MST 2026 grn033 np=16 sc=4 4 4 cutoff=-4
+```
+
+### dft/GaAsv2/fp_fp_GaAsv2_d_2789407_2.out  (12-10T07:46Z)
+```
+stage=disp start Thu Dec 10 00:15:09 MST 2026 grn062 np=16 sc=4 4 4 cutoff=-4
+```
+
+### dft/GaAsv2/fp_fp_GaAsv2_d_2789407_3.out  (12-10T07:41Z)
+```
+stage=disp start Thu Dec 10 00:15:24 MST 2026 grn055 np=16 sc=4 4 4 cutoff=-4
+```
+
+### dft/GaAsv2/fp_fp_GaAsv2_d_2789407_4.out  (12-10T07:46Z)
+```
+stage=disp start Thu Dec 10 00:15:31 MST 2026 grn021 np=16 sc=4 4 4 cutoff=-4
+```
+
+### dft/GaAsv2/fp_fp_GaAsv2_d_2789407_5.out  (12-10T07:42Z)
+```
+stage=disp start Thu Dec 10 00:42:01 MST 2026 grn033 np=16 sc=4 4 4 cutoff=-4
+```
+
+### dft/GaAsv2/fp_fp_GaAsv2_d_2789407_6.out  (12-10T07:47Z)
+```
+stage=disp start Thu Dec 10 00:47:19 MST 2026 grn057 np=16 sc=4 4 4 cutoff=-4
+```
+
+### dft/GaAsv2/fp_fp_GaAsv2_d_2789407_7.out  (12-10T07:50Z)
+```
+stage=disp start Thu Dec 10 00:50:02 MST 2026 grn057 np=16 sc=4 4 4 cutoff=-4
+```
+
+### dft/GaAsv2/matdyn.out  (12-10T07:13Z)
+```
+```
+
+### dft/GaAsv2/ph.out  (12-10T07:13Z)
 ```
      Atomic displacements:
      Atomic displacements:
@@ -827,6 +884,10 @@ relaxed |a| (A): [3.96053 3.96053 3.96053] volume A^3: 43.9283
      Atomic displacements:
      Atomic displacements:
      Atomic displacements:
+```
+
+### dft/GaAsv2/q2r.out  (12-10T07:13Z)
+```
 ```
 
 ### dft/GaAsv2/relax.out  (12-09T21:45Z)
@@ -842,6 +903,10 @@ relaxed |a| (A): [3.96053 3.96053 3.96053] volume A^3: 43.9283
 ```
 
 ### dft/GaAsv2/scf.out  (12-09T21:45Z)
+```
+```
+
+### dft/GaAsv2/sow.out  (12-10T07:14Z)
 ```
 ```
 
@@ -996,7 +1061,7 @@ stage=prep start Wed Dec  9 15:03:56 MST 2026 grn034 np=16 sc=4 4 3 cutoff=-4
 relaxed |a| (A): [3.21927 3.21927 5.2442 ] volume A^3: 47.0678
 ```
 
-### dft/GaNv2/ph.out  (12-10T06:57Z)
+### dft/GaNv2/ph.out  (12-10T07:57Z)
 ```
      Atomic displacements:
      Atomic displacements:
@@ -2198,7 +2263,7 @@ dT_eq 52.993 dT_lat 52.864
 
 ## GiftBTE runs active in the last 2 hours (iterations, last residual)
 ```
-conv15/g_1e-7_b12_th4ph4_fine/run.log 1031 Temperature:3.57038e-08
+conv15/g_1e-7_b12_th4ph4_fine/run.log 1133 Temperature:2.24554e-08
 ```
 
 ## First-principles materials
@@ -2209,7 +2274,7 @@ conv15/g_1e-7_b12_th4ph4_fine/run.log 1031 Temperature:3.57038e-08
 | C | done | done | done | done | 76/76 | 0.2417034176E+04 |
 | Cv2 | done | done | done | done | 76/76 | 0.2708676812E+04 |
 | GaAs | done | done | done | done | 144/144 | 0.4012062874E+02 |
-| GaAsv2 | done | done |  |  |  |  |
+| GaAsv2 | done | done | done | done | 14/164 |  |
 | GaN | done | done | done | done | 92/92 | 0.2230265626E+03 |
 | GaNv2 | done | done |  |  |  |  |
 | Ge | done | done | done | done | 76/76 | 0.5217915087E+02 |
