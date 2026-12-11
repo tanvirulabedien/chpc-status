@@ -1,13 +1,13 @@
-# CHPC status, 2026-12-10T23:07Z (Thu Dec 10 16:07 MST)
+# CHPC status, 2026-12-11T00:07Z (Thu Dec 10 17:07 MST)
 
 ## Queue
 ```
 CLUSTER: granite
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
-   2747254  s15_1e-9_b12_m1   R    18:21:35  3-00:00:00 grn062
+   2747254  s15_1e-9_b12_m1   R    19:21:57  3-00:00:00 grn062
 CLUSTER: notchpeak
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
-  17945344      chpc-status   R        0:05       10:00 notch308
+  17947919      chpc-status   R        0:06       10:00 notch082
 CLUSTER: kingspeak
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
 ```
@@ -100,10 +100,10 @@ mesh: 115536 cells, hot spot 4224 cells, bands 8, kappa 145.00 W/mK
   GMRES it 925 res 5.58e-12 t 5536s
 ```
 
-### conv15/swift_s15_1e-9_b12_m1_2747254.out  (12-10T22:36Z)
+### conv15/swift_s15_1e-9_b12_m1_2747254.out  (12-10T23:51Z)
 ```
 mesh: 924288 cells, hot spot 33792 cells, bands 8, kappa 145.00 W/mK
-  GMRES it 675 res 7.20e-08 t 64210s
+  GMRES it 725 res 4.62e-08 t 68722s
 ```
 
 ### dft/AlN/BTE.out  (12-09T21:44Z)
@@ -2304,24 +2304,6 @@ dT_eq 75.765 dT_lat 90.125
 ```
 wall=320 iters=118 finished=1
 dT_eq 75.628 dT_lat 89.980
-```
-
-### finfet_paperbands/lin12db_1e-7_2735170.out  (12-08T00:06Z)
-```
-wall=1296 iters=901 finished=1
-dT_eq 4.341 dT_lat 4.343
-```
-
-### finfet_paperbands/lin12db_1e-8_2735169.out  (12-07T23:49Z)
-```
-wall=402 iters=259 finished=1
-dT_eq 8.216 dT_lat 8.229
-```
-
-### finfet_paperbands/lin12db_1e-9_2735168.out  (12-07T23:42Z)
-```
-wall=278 iters=165 finished=1
-dT_eq 52.993 dT_lat 52.864
 ```
 
 ## GiftBTE runs active in the last 2 hours (iterations, last residual)
