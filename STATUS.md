@@ -1,13 +1,13 @@
-# CHPC status, 2026-12-11T00:07Z (Thu Dec 10 17:07 MST)
+# CHPC status, 2026-12-11T01:08Z (Thu Dec 10 18:08 MST)
 
 ## Queue
 ```
 CLUSTER: granite
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
-   2747254  s15_1e-9_b12_m1   R    19:21:57  3-00:00:00 grn062
+   2747254  s15_1e-9_b12_m1   R    20:22:43  3-00:00:00 grn062
 CLUSTER: notchpeak
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
-  17947919      chpc-status   R        0:06       10:00 notch082
+  17950193      chpc-status   R        0:06       10:00 notch081
 CLUSTER: kingspeak
      JOBID             NAME  ST        TIME  TIME_LIMIT NODELIST(REASON)
 ```
@@ -100,10 +100,10 @@ mesh: 115536 cells, hot spot 4224 cells, bands 8, kappa 145.00 W/mK
   GMRES it 925 res 5.58e-12 t 5536s
 ```
 
-### conv15/swift_s15_1e-9_b12_m1_2747254.out  (12-10T23:51Z)
+### conv15/swift_s15_1e-9_b12_m1_2747254.out  (12-11T00:29Z)
 ```
 mesh: 924288 cells, hot spot 33792 cells, bands 8, kappa 145.00 W/mK
-  GMRES it 725 res 4.62e-08 t 68722s
+  GMRES it 750 res 3.70e-08 t 70997s
 ```
 
 ### dft/AlN/BTE.out  (12-09T21:44Z)
